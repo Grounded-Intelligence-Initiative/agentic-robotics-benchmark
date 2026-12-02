@@ -1,0 +1,47 @@
+# satellite_servicing_refuel: a free-floating servicer (one rigid body with on/off thrusters and a 7-DoF arm with a
+# gripper, a cap driver with a heater and a fill nozzle) captures a tumbling client by its launch adapter ring,
+# detumbles and berths it, peels a blanket flap off the fill valve, removes two coaxial threaded caps, transfers, and
+# re-caps both to their stated torque. MuJoCo rigid bodies, zero gravity, 10 Hz control. The client's pose and motion
+# come only from the servicer's stereo cameras (sun, earth albedo and own lights, look-alike faces) against the
+# manual's nominal geometry. Per client, hidden: mass properties and tumble, ring load limits, flap peel and tear,
+# and per cap one of four kinds (micro-slip thread, softening polymer stem, cold-welded thread, galling thread) with
+# its breakaway, stem yield and damage to shear, rocking and heater response, strip torque. The agent leaves a
+# closed_loop controller (run.sh) that the grader drives over the kit's stdio wire, with probe pairs, on a fixed
+# hidden set of 10 episodes (10 hidden clients); credit all or nothing per episode. A commissioning service gives 5
+# sessions on 4 development clients (no credit, no ground truth). tests/README.md.
+
+schema_version = "1.4+ale.1"
+artifacts = ["/home/user/submission"]
+
+[task]
+name = "grounded-intelligence-initiative/satellite_servicing_refuel"
+
+[metadata]
+platform = "space"
+tags = ["on-orbit-servicing", "free-floating", "tumbling-target", "grapple", "detumble", "berthing",
+        "stereo-vision", "pose-estimation", "symmetric-target", "lighting", "threaded-fastener", "torque-control",
+        "contact-mechanics", "irreversible-failure", "closed-loop", "mujoco", "commissioning", "oracle-token"]
+
+[environment]
+cpus = 8
+memory_mb = 16384
+
+# 3 h; five commissioning sessions on development clients (a session runs at simulation speed, a few minutes).
+[agent]
+timeout_sec = 10800
+network_mode = "no-network"
+
+# 10 episodes, each at most 30000 control steps. The controller's own time is budgeted at 9000 s (grader_config.json:
+# its replies plus 0.1 s per frame asked for); the simulation and the drawing come on top: 300000 steps at 1.5 ms
+# (measured, lightly loaded host) are 450 s, at 5 ms (a loaded host) 1500 s; a frame is drawn by OSMesa on the CPU
+# and given sensor noise, at most 0.07 s (measured, one CPU): a controller that spends its whole budget on frames
+# asks for 90000, at most 6300 s beyond their price. Self-tests (numerics, render) 120 s, staging 360 s.
+# (1500 + 9000 + 6300 + 120 + 360) x 1.35 = 23328 s.
+[verifier]
+timeout_sec = 23400
+environment_mode = "separate"
+
+[verifier.environment]
+cpus = 8
+memory_mb = 16384
+gpus = 0

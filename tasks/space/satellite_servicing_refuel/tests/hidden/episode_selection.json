@@ -1,0 +1,263 @@
+{
+ "rule": "candidates are taken in index order; a candidate is kept when the reference completed it (credit 1) in its run over the wire; the first N kept form the set. The set therefore holds only work orders the reference completes; it says nothing of the others' difficulty.",
+ "n": 10,
+ "order_salt": "sat-order-5b7e",
+ "frozen_sha256": {
+  "sat_sim.py": "069d9389ac38f743a4b38b3c0e0c2cf6b0094072976d188cbfbe604becec8f64",
+  "sat_env.py": "c827e78bc6656dca249b4f755092d274ff842e94650eb2f34ef3034dce0a4287",
+  "episode.py": "c89fcb2b6f3a2f4ba7b57318401958cdce760a9f0bf89dcd5385c5e056cae7d3",
+  "sat_grade.py": "c0f8092ee5790d2dd54dd9721954e61e572320ad97fb43aed7215641d14f2f38"
+ },
+ "graded_order": [
+  {
+   "unit": "s1",
+   "candidate": 1
+  },
+  {
+   "unit": "s3",
+   "candidate": 3
+  },
+  {
+   "unit": "s6",
+   "candidate": 6
+  },
+  {
+   "unit": "s0",
+   "candidate": 0
+  },
+  {
+   "unit": "s9",
+   "candidate": 9
+  },
+  {
+   "unit": "s2",
+   "candidate": 2
+  },
+  {
+   "unit": "s5",
+   "candidate": 5
+  },
+  {
+   "unit": "s8",
+   "candidate": 8
+  },
+  {
+   "unit": "s4",
+   "candidate": 4
+  },
+  {
+   "unit": "s7",
+   "candidate": 7
+  }
+ ],
+ "candidates": [
+  {
+   "index": 0,
+   "credit": 1.0,
+   "steps": 7010,
+   "end": "done",
+   "outcome": "done",
+   "incident": null,
+   "forms": [
+    "slip",
+    "slip"
+   ],
+   "kept": true
+  },
+  {
+   "index": 1,
+   "credit": 1.0,
+   "steps": 6163,
+   "end": "done",
+   "outcome": "done",
+   "incident": null,
+   "forms": [
+    "soft",
+    "soft"
+   ],
+   "kept": true
+  },
+  {
+   "index": 2,
+   "credit": 1.0,
+   "steps": 6417,
+   "end": "done",
+   "outcome": "done",
+   "incident": null,
+   "forms": [
+    "soft",
+    "slip"
+   ],
+   "kept": true
+  },
+  {
+   "index": 3,
+   "credit": 1.0,
+   "steps": 6684,
+   "end": "done",
+   "outcome": "done",
+   "incident": null,
+   "forms": [
+    "galling",
+    "soft"
+   ],
+   "kept": true
+  },
+  {
+   "index": 4,
+   "credit": 1.0,
+   "steps": 6432,
+   "end": "done",
+   "outcome": "done",
+   "incident": null,
+   "forms": [
+    "slip",
+    "soft"
+   ],
+   "kept": true
+  },
+  {
+   "index": 5,
+   "credit": 1.0,
+   "steps": 6591,
+   "end": "done",
+   "outcome": "done",
+   "incident": null,
+   "forms": [
+    "slip",
+    "soft"
+   ],
+   "kept": true
+  },
+  {
+   "index": 6,
+   "credit": 1.0,
+   "steps": 6343,
+   "end": "done",
+   "outcome": "done",
+   "incident": null,
+   "forms": [
+    "soft",
+    "soft"
+   ],
+   "kept": true
+  },
+  {
+   "index": 7,
+   "credit": 1.0,
+   "steps": 8153,
+   "end": "done",
+   "outcome": "done",
+   "incident": null,
+   "forms": [
+    "seized",
+    "slip"
+   ],
+   "kept": true
+  },
+  {
+   "index": 8,
+   "credit": 1.0,
+   "steps": 6661,
+   "end": "done",
+   "outcome": "done",
+   "incident": null,
+   "forms": [
+    "slip",
+    "galling"
+   ],
+   "kept": true
+  },
+  {
+   "index": 9,
+   "credit": 1.0,
+   "steps": 6135,
+   "end": "done",
+   "outcome": "done",
+   "incident": null,
+   "forms": [
+    "slip",
+    "soft"
+   ],
+   "kept": true
+  },
+  {
+   "index": 10,
+   "credit": 1.0,
+   "steps": 6089,
+   "end": "done",
+   "outcome": "done",
+   "incident": null,
+   "forms": [
+    "slip",
+    "soft"
+   ],
+   "kept": false
+  },
+  {
+   "index": 11,
+   "credit": 1.0,
+   "steps": 6270,
+   "end": "done",
+   "outcome": "done",
+   "incident": null,
+   "forms": [
+    "soft",
+    "slip"
+   ],
+   "kept": false
+  },
+  {
+   "index": 12,
+   "credit": 1.0,
+   "steps": 6184,
+   "end": "done",
+   "outcome": "done",
+   "incident": null,
+   "forms": [
+    "soft",
+    "slip"
+   ],
+   "kept": false
+  },
+  {
+   "index": 13,
+   "credit": 1.0,
+   "steps": 11212,
+   "end": "done",
+   "outcome": "done",
+   "incident": null,
+   "forms": [
+    "slip",
+    "soft"
+   ],
+   "kept": false
+  },
+  {
+   "index": 14,
+   "credit": 1.0,
+   "steps": 6474,
+   "end": "done",
+   "outcome": "done",
+   "incident": null,
+   "forms": [
+    "slip",
+    "galling"
+   ],
+   "kept": false
+  },
+  {
+   "index": 15,
+   "credit": 1.0,
+   "steps": 6294,
+   "end": "done",
+   "outcome": "done",
+   "incident": null,
+   "forms": [
+    "soft",
+    "slip"
+   ],
+   "kept": false
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{"seed": 0, "ok": true, "why": "done", "phase": "done", "co": [13.7, 9.5], "ci": [7.7, 8.2], "dmg": [0.0, 0.0], "log": ["('co_sensor', 60, 411.6)", "('ci_sensor', 3, 25.0)"]}
+{"seed": 1, "ok": true, "why": "done", "phase": "done", "co": [6.7, 17.6], "ci": [4.2, 9.9], "dmg": [0.0, 0.0], "log": ["('co_sensor', 6, 40.4)", "('ci_sensor', 60, 330.8)"]}
+{"seed": 2, "ok": true, "why": "done", "phase": "done", "co": [6.5, 15.6], "ci": [2.8, 5.3], "dmg": [0.0, 0.005], "log": ["('co_sensor', 63, 359.0)", "('ci_sensor', 63, 339.1)"]}
+{"seed": 3, "ok": true, "why": "done", "phase": "done", "co": [13.7, 15.1], "ci": [7.4, 5.0], "dmg": [0.0, 0.042], "log": ["('co_sensor', 27, 180.0)", "('ci_sensor', 63, 363.1)"]}
+{"seed": 4, "ok": true, "why": "done", "phase": "done", "co": [11.5, 13.0], "ci": [3.3, 8.8], "dmg": [0.0, 0.0], "log": ["('co_sensor', 63, 411.2)", "('ci_sensor', 21, 116.7)"]}
+{"seed": 5, "ok": true, "why": "done", "phase": "done", "co": [9.1, 8.2], "ci": [7.4, 5.3], "dmg": [0.0, 0.012], "log": ["('co_sensor', 36, 228.8)", "('ci_sensor', 21, 127.9)"]}
+{"seed": 6, "ok": true, "why": "done", "phase": "done", "co": [5.4, 15.9], "ci": [2.5, 9.6], "dmg": [0.0, 0.0], "log": ["('co_sensor', 3, 22.6)", "('ci_sensor', 3, 19.3)"]}
+{"seed": 7, "ok": true, "why": "done", "phase": "done", "co": [10.3, 14.3], "ci": [2.8, 6.7], "dmg": [0.0, 0.0], "log": ["('co_sensor', 6, 46.8)", "('ci_sensor', 63, 341.2)"]}
+{"seed": 8, "ok": true, "why": "done", "phase": "done", "co": [11.2, 15.1], "ci": [3.6, 5.9], "dmg": [0.0, 0.0], "log": ["('co_sensor', 12, 88.3)", "('ci_sensor', 12, 69.6)"]}
+{"seed": 9, "ok": true, "why": "done", "phase": "done", "co": [4.1, 12.0], "ci": [5.1, 4.4], "dmg": [0.0, 0.01], "log": ["('co_sensor', 12, 71.1)", "('ci_sensor', 63, 356.6)"]}
+{"seed": 10, "ok": true, "why": "done", "phase": "done", "co": [13.7, 16.9], "ci": [2.5, 6.5], "dmg": [0.0, 0.0], "log": ["('co_sensor', 60, 402.3)", "('ci_sensor', 51, 276.9)"]}
+{"seed": 11, "ok": true, "why": "done", "phase": "done", "co": [4.1, 15.3], "ci": [6.0, 5.0], "dmg": [0.0, 0.006], "log": ["('co_sensor', 15, 85.9)", "('ci_sensor', 12, 74.8)"]}
+{"seed": 12, "ok": true, "why": "done", "phase": "done", "co": [10.9, 14.1], "ci": [3.0, 6.2], "dmg": [0.0, 0.002], "log": ["('co_sensor', 24, 153.1)", "('ci_sensor', 63, 343.4)"]}
+{"seed": 13, "ok": true, "why": "done", "phase": "done", "co": [12.2, 14.1], "ci": [5.0, 7.3], "dmg": [0.0, 0.0], "log": ["('co_sensor', 39, 246.4)", "('ci_sensor', 54, 302.0)"]}
+{"seed": 14, "ok": true, "why": "done", "phase": "done", "co": [14.0, 10.9], "ci": [3.2, 5.6], "dmg": [0.0, 0.005], "log": ["('co_sensor', 18, 121.8)", "('ci_sensor', 63, 345.6)"]}
+{"seed": 15, "ok": true, "why": "done", "phase": "done", "co": [10.2, 10.1], "ci": [6.8, 7.8], "dmg": [0.0, 0.0], "log": ["('co_sensor', 18, 118.8)", "('ci_sensor', 3, 24.1)"]}
+{"seed": 16, "ok": true, "why": "done", "phase": "done", "co": [11.7, 8.6], "ci": [3.6, 5.3], "dmg": [0.0, 0.013], "log": ["('co_sensor', 63, 406.9)", "('ci_sensor', 63, 354.2)"]}
+{"seed": 17, "ok": true, "why": "done", "phase": "done", "co": [12.9, 10.8], "ci": [7.8, 6.8], "dmg": [0.0, 0.001], "log": ["('co_sensor', 60, 400.0)", "('ci_sensor', 63, 370.0)"]}
+{"seed": 18, "ok": true, "why": "done", "phase": "done", "co": [10.8, 12.0], "ci": [2.7, 4.2], "dmg": [0.0, 0.002], "log": ["('co_sensor', 60, 364.7)", "('ci_sensor', 3, 19.6)"]}
+{"seed": 19, "ok": true, "why": "done", "phase": "done", "co": [13.8, 17.7], "ci": [8.0, 5.4], "dmg": [0.0, 0.023], "log": ["('co_sensor', 60, 404.0)", "('ci_sensor', 63, 363.8)"]}
+SUMMARY sensor_cap noise=0.0: 20/20

@@ -1,0 +1,8 @@
+{
+  "metric": "mean_episode_credit",
+  "direction": "higher",
+  "value": 1.0,
+  "full_at": 1.0,
+  "source": "Own measurement, 2026-12-01, on the fixed hidden set (tests/hidden/episodes.json: 10 episodes, one per hidden client) with this build's grader loop (sat_grade.run_episodes over the real wire, review/run_local.py, as an ordinary account, one controller process for the run): the privileged reference (solution/solve.sh, token truth) completed every episode, credit 1.0 in each (6135-8153 steps, 'done'), probe pairs differing in 663 of 663, its own time 35-37 s for the run (two runs, identical steps). The simulation part of the numerics fingerprint is identical in the task image and on the measuring host (tests/numerics.json, written in the image).",
+  "note": "Measured, not drawn. The set holds only jobs the reference completed when it was selected (review/select_set.py, tests/hidden/episode_selection.json: 16 candidates run, 16 completed, the first 10 kept). Every reply of the reference is its truth plan re-expressed from that copy's own joint readings, so its run does not depend on which copy of a probe pair comes first; its candidate runs and the set's run gave the same steps."
+}
