@@ -1,0 +1,57 @@
+# tactile_inhand_reorientation_unknown_mass (dexterous in-hand reorientation of parts with UNKNOWN mass, on a
+# LEAP 16-DoF hand; platform "hand"; tests/README.md).
+#
+# A cupped LEAP right hand holds a small machined part. The agent writes the hand's AUTONOMOUS controller: at each
+# 50 Hz control tick it gets the joint readings, the 4x4 tactile pads on each fingertip, a wrist camera frame and the
+# next target orientation, and answers a 16-dof position command (or flags a hold). Each hidden episode gives the
+# part's unknown mass distribution and friction (drawn per object, never revealed) and four target orientations to
+# reach and hold in sequence; a drop or a fingertip load above the crush limit ends the episode early. Score =
+# the mean over the 12 fixed hidden objects of the mean per-target credit (tests/hidden/seeds.json, selected by the
+# pre-registered rule of tests/hidden/selection.json; the hidden hand's nuisance parameters differ from the training
+# hand's). The oracle is a predictive-sampling MPC that reads the cell's ground truth via a 256-bit token.
+# Realism rule: the agent gets what a robotics engineer would have: the hand's data sheet and nominal model, a public
+# object catalogue (nominal dims, mass range, crush load, symmetries, rest orientations), three practice objects with
+# full truth and recorded scripted manipulations, the training ground (a black-box service: 24 trials on the training
+# hand, the robot's own log and an inspection-station end orientation), the grader's submission checks and a wire
+# skeleton; the cell's code, the hidden hand and every ground truth stay out of reach.
+
+schema_version = "1.4+ale.1"
+# Where the agent leaves its work (run.sh and its helper modules).
+artifacts = ["/home/user/submission"]
+
+[task]
+name = "grounded-intelligence-initiative/tactile_inhand_reorientation_unknown_mass"
+
+[metadata]
+# One of the benchmark's platform keys (tasks/platforms.json); the folder lives at tasks/hand/<name>/. The metric
+# (reorientation_score, higher) lives in tests/anchor.json.
+platform = "hand"
+tags = ["dexterous-manipulation", "in-hand", "tactile", "leap-hand", "unknown-mass", "mujoco", "closed-loop",
+        "code-as-policy", "hidden-seed", "oracle-token"]
+
+[environment]
+cpus = 8
+memory_mb = 16384
+
+# setup (no field: the engine bounds it at a fixed 1800 s): the givens in the agent home and the training ground.
+# [agent] timeout_sec: 8 h. [verifier] timeout_sec: the import check (at most 120 s), the desktop settle (at most
+# 60 s), then 12 hidden episodes, each a cell build (about 10-30 s on 8 CPUs) plus the controller within its 30 s
+# per-tick step deadline, a 600 s controller budget and the episode wall cap of 1800 s
+# (max(2.5 x the oracle's worst episode wall, 1800 s). Measured on the task image, 8 vCPUs (validate-01ee89d3): total grading wall 2946.5 s for the 12 episodes under contention (per-episode walls are not recorded in the grader's metrics); the oracle's longest episode was mug seed 3109200668333095679 at 2520 ticks = 50.4 s simulated, and an uncontended control run of the oracle measured 6.08 wall-s per sim-s, i.e. about 310-490 s per episode at the 80 s simulated cap -- 1800 s holds with margin). The grader's own
+# wall_cap_s is 22200 = 12 x 1800 + 600; timeout_sec adds 1200 s of startup/shutdown margin -> 23400 s.
+[agent]
+timeout_sec = 28800
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 23400
+# Separate verification: the grader runs as root in a fresh verifier sandbox from the task image that the agent never
+# touched, with only the declared artifact (the submission) restored into it, so nothing else the agent left reaches
+# it. environment/setup/setup.sh does not run there: tests/test.sh builds the grader's environment itself. The agent's
+# program runs during verify, so the verifier gets the agent's resources (CPU rendering: no GPU).
+environment_mode = "separate"
+
+[verifier.environment]
+cpus = 8
+memory_mb = 16384
+gpus = 0

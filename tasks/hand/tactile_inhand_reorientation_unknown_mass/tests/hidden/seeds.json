@@ -1,0 +1,151 @@
+{
+ "hidden": [
+  {
+   "shape": "cuboid",
+   "seed": 6655341313602503011
+  },
+  {
+   "shape": "cuboid",
+   "seed": 3828372765910940811
+  },
+  {
+   "shape": "hexprism",
+   "seed": 5724961248408499595
+  },
+  {
+   "shape": "hexprism",
+   "seed": 198807092837556187
+  },
+  {
+   "shape": "prism",
+   "seed": 7176255298277673902
+  },
+  {
+   "shape": "prism",
+   "seed": 9129979739926115096
+  },
+  {
+   "shape": "bracket",
+   "seed": 8652288362729272511
+  },
+  {
+   "shape": "bracket",
+   "seed": 1041802612727445105
+  },
+  {
+   "shape": "tee",
+   "seed": 2277563150868271896
+  },
+  {
+   "shape": "tee",
+   "seed": 50692618400204220
+  },
+  {
+   "shape": "mug",
+   "seed": 100055918877214461
+  },
+  {
+   "shape": "mug",
+   "seed": 5214499175581855114
+  }
+ ],
+ "training": [
+  {
+   "shape": "cuboid",
+   "seed": 2614804382800972401
+  },
+  {
+   "shape": "cuboid",
+   "seed": 384024118784714493
+  },
+  {
+   "shape": "cuboid",
+   "seed": 8132809735553507453
+  },
+  {
+   "shape": "cuboid",
+   "seed": 4454243617678132863
+  },
+  {
+   "shape": "hexprism",
+   "seed": 1749864138205582323
+  },
+  {
+   "shape": "hexprism",
+   "seed": 3847509609833043835
+  },
+  {
+   "shape": "hexprism",
+   "seed": 2293123812971911495
+  },
+  {
+   "shape": "hexprism",
+   "seed": 6899614765001414912
+  },
+  {
+   "shape": "prism",
+   "seed": 4256929562067128083
+  },
+  {
+   "shape": "prism",
+   "seed": 2498264379988968877
+  },
+  {
+   "shape": "prism",
+   "seed": 1730678133332608285
+  },
+  {
+   "shape": "prism",
+   "seed": 2063977292273413038
+  },
+  {
+   "shape": "bracket",
+   "seed": 1361708557513760768
+  },
+  {
+   "shape": "bracket",
+   "seed": 6761918130268113681
+  },
+  {
+   "shape": "bracket",
+   "seed": 5170883208842157560
+  },
+  {
+   "shape": "bracket",
+   "seed": 7505335864767000581
+  },
+  {
+   "shape": "tee",
+   "seed": 9199518943531490379
+  },
+  {
+   "shape": "tee",
+   "seed": 7760611740211658989
+  },
+  {
+   "shape": "tee",
+   "seed": 4358852330608021736
+  },
+  {
+   "shape": "tee",
+   "seed": 332759212946873144
+  },
+  {
+   "shape": "mug",
+   "seed": 1585044576658627076
+  },
+  {
+   "shape": "mug",
+   "seed": 8351317259674376027
+  },
+  {
+   "shape": "mug",
+   "seed": 8364857465674318534
+  },
+  {
+   "shape": "mug",
+   "seed": 844664882386368843
+  }
+ ],
+ "note": "hidden and training sets chosen by the pre-registered rule of selection.json (rule version 1): first 2 (hidden) and first 4 (training) admitted candidates per shape in listed order"
+}

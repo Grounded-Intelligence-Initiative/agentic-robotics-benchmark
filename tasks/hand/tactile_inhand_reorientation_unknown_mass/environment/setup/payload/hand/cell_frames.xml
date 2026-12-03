@@ -1,0 +1,25 @@
+<!-- Where this cell's frames sit on the published LEAP right-hand model
+     (right_hand.xml, MuJoCo Menagerie). Each element belongs inside the
+     body named in the comment above it — the cell adds exactly these.
+     Coordinates are palm-body local (metres); x points toward the
+     fingertips, z along the palm's outward normal. -->
+
+<!-- inside <body name="palm">: the palm frame (parts rest on it; the
+     object orientation of every target is relative to this site) -->
+<site name="palm" pos="-0.014 -0.045 -0.05" xyaxes="1 0 0  0 -1 0"/>
+
+<!-- inside <body name="palm">: the wrist camera, mounted at the heel and
+     looking along the palm toward the fingers -->
+<camera name="wrist" pos="-0.116 -0.040 -0.036" xyaxes="0 1 0  0.23 0 -1" fovy="57"/>
+
+<!-- inside <body name="if_ds">: index fingertip pad frame -->
+<site name="pad_if_tip" pos="0.0 -0.044 0.024" xyaxes="0 -1 0  1 0 0"/>
+<!-- inside <body name="mf_ds">: middle fingertip pad frame -->
+<site name="pad_mf_tip" pos="0.0 -0.044 0.024" xyaxes="0 -1 0  1 0 0"/>
+<!-- inside <body name="rf_ds">: ring fingertip pad frame -->
+<site name="pad_rf_tip" pos="0.0 -0.044 0.024" xyaxes="0 -1 0  1 0 0"/>
+<!-- inside <body name="th_ds">: thumb fingertip pad frame -->
+<site name="pad_th_tip" pos="0.0 -0.055 -0.024" xyaxes="0 -1 0  -1 0 0"/>
+
+<!-- at world level: the catch tray below the hand -->
+<geom name="catch_floor" type="plane" size="0.25 0.25 0.01" rgba="0.24 0.25 0.29 1"/>

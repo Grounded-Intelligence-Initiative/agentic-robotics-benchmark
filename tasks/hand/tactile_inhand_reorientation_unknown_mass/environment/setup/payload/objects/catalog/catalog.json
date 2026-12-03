@@ -1,0 +1,434 @@
+{
+ "units": "metres, kg, N; quats (w,x,y,z), part frame = mesh frame",
+ "tolerances": {
+  "scale": [
+   0.9,
+   1.1
+  ],
+  "friction": {
+   "sliding": [
+    0.35,
+    1.2
+   ],
+   "torsional_m": [
+    0.0005,
+    0.004
+   ],
+   "rolling_m": [
+    5e-05,
+    0.0005
+   ]
+  },
+  "com_offset": "per shape, com_offset_fraction_max of each half-extent along each part axis"
+ },
+ "shapes": {
+  "mug": {
+   "dims": [
+    0.0658,
+    0.0448,
+    0.030799999999999998
+   ],
+   "mass_range_kg": [
+    0.06,
+    0.16
+   ],
+   "crush_load_n": 20.0,
+   "symmetry_quats": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     6.123233995736766e-17,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rest_orientations": [
+    [
+     0.7031450141460439,
+     0.7028308798478314,
+     0.07764001530991027,
+     -0.07474798607025968
+    ],
+    [
+     -1.033888748974346e-07,
+     -0.9999999237363681,
+     -0.00026862847581476945,
+     0.00012728310693387615
+    ],
+    [
+     -0.5008610065431939,
+     0.5018238831069957,
+     -0.4981685996250832,
+     -0.49913795775670955
+    ]
+   ],
+   "note": "every physical part is its own unit: its size is within the scale tolerance of the nominal dims, its mass inside the range below; its centre of mass may sit off the part-frame origin (the centre of its bounding box) by up to com_offset_fraction_max of each half-extent along each part axis, and its friction coefficients lie anywhere in the tolerance ranges",
+   "com_offset_fraction_max": [
+    0.13,
+    0.17,
+    0.29
+   ]
+  },
+  "cuboid": {
+   "dims": [
+    0.0644,
+    0.0392,
+    0.030799999999999998
+   ],
+   "mass_range_kg": [
+    0.06,
+    0.16
+   ],
+   "crush_load_n": 20.0,
+   "symmetry_quats": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     6.123233995736766e-17,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     6.123233995736766e-17,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     6.123233995736766e-17,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "rest_orientations": [
+    [
+     0.0,
+     -0.99999964687713,
+     0.0001636906082140288,
+     0.0
+    ],
+    [
+     0.7071062895216195,
+     0.7071062895216195,
+     0.00021058007426323633,
+     0.00021058007426323633
+    ],
+    [
+     -0.193467,
+     -0.680125,
+     -0.193467,
+     0.680125
+    ]
+   ],
+   "note": "every physical part is its own unit: its size is within the scale tolerance of the nominal dims, its mass inside the range below; its centre of mass may sit off the part-frame origin (the centre of its bounding box) by up to com_offset_fraction_max of each half-extent along each part axis, and its friction coefficients lie anywhere in the tolerance ranges",
+   "com_offset_fraction_max": [
+    0.11,
+    0.19,
+    0.28
+   ]
+  },
+  "prism": {
+   "dims": [
+    0.07882700000000001,
+    0.066843,
+    0.030799999999999998
+   ],
+   "mass_range_kg": [
+    0.06,
+    0.16
+   ],
+   "crush_load_n": 20.0,
+   "symmetry_quats": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rest_orientations": [
+    [
+     -0.6064292742214421,
+     0.605686605279656,
+     0.36488934135406875,
+     0.3636535576840338
+    ],
+    [
+     0.6513526110226464,
+     -0.6552004309098062,
+     0.26591702154169106,
+     0.27520820844404525
+    ],
+    [
+     0.7060985654776815,
+     0.7058448213710938,
+     0.0422185471991722,
+     -0.03773903930097405
+    ],
+    [
+     0.0,
+     -0.9999995723647244,
+     0.0006261584212107763,
+     0.0
+    ],
+    [
+     -0.9999969220893214,
+     0.0,
+     0.0,
+     0.002528629843090935
+    ]
+   ],
+   "note": "every physical part is its own unit: its size is within the scale tolerance of the nominal dims, its mass inside the range below; its centre of mass may sit off the part-frame origin (the centre of its bounding box) by up to com_offset_fraction_max of each half-extent along each part axis, and its friction coefficients lie anywhere in the tolerance ranges",
+   "com_offset_fraction_max": [
+    0.07,
+    0.13,
+    0.33
+   ]
+  },
+  "bracket": {
+   "dims": [
+    0.0616,
+    0.04619999999999999,
+    0.030799999999999998
+   ],
+   "mass_range_kg": [
+    0.06,
+    0.16
+   ],
+   "crush_load_n": 20.0,
+   "symmetry_quats": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rest_orientations": [
+    [
+     0.6775313918658032,
+     -0.6793873817071523,
+     0.19604308679752033,
+     0.20236332834875817
+    ],
+    [
+     -0.9999968637400352,
+     -6.104847038858018e-05,
+     -1.2770444910599212e-05,
+     -0.002336337966475699
+    ],
+    [
+     -6.16730472514831e-05,
+     -0.9999864331610724,
+     -0.005240675795740779,
+     1.2705716930434627e-05
+    ],
+    [
+     0.7071031689275044,
+     0.7071030172692702,
+     -0.0022920501072446475,
+     -0.0022226240530590913
+    ],
+    [
+     -0.4804821379839054,
+     -0.5188487386592104,
+     0.48041307254148113,
+     -0.5187846764655019
+    ],
+    [
+     -0.501658751054425,
+     0.49884055385985593,
+     -0.501157081348545,
+     -0.49833643531605665
+    ]
+   ],
+   "note": "every physical part is its own unit: its size is within the scale tolerance of the nominal dims, its mass inside the range below; its centre of mass may sit off the part-frame origin (the centre of its bounding box) by up to com_offset_fraction_max of each half-extent along each part axis, and its friction coefficients lie anywhere in the tolerance ranges",
+   "com_offset_fraction_max": [
+    0.18,
+    0.3,
+    0.29
+   ]
+  },
+  "hexprism": {
+   "dims": [
+    0.034,
+    0.029444863728670917,
+    0.05
+   ],
+   "mass_range_kg": [
+    0.06,
+    0.16
+   ],
+   "crush_load_n": 20.0,
+   "symmetry_quats": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     6.123233995736766e-17,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     6.123233995736766e-17,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.8660254037844387,
+     0.0,
+     0.0,
+     0.5000000000000001
+    ],
+    [
+     0.5000000000000001,
+     0.0,
+     0.0,
+     0.8660254037844386
+    ],
+    [
+     6.123233995736766e-17,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.49999999999999983,
+     -0.0,
+     -0.0,
+     -0.8660254037844387
+    ],
+    [
+     0.8660254037844387,
+     0.0,
+     0.0,
+     -0.5000000000000001
+    ],
+    [
+     6.123233995736767e-17,
+     0.8660254037844387,
+     0.5000000000000001,
+     0.0
+    ],
+    [
+     6.123233995736766e-17,
+     0.5000000000000001,
+     0.8660254037844386,
+     0.0
+    ],
+    [
+     6.123233995736766e-17,
+     -0.49999999999999983,
+     0.8660254037844387,
+     0.0
+    ],
+    [
+     6.123233995736767e-17,
+     -0.8660254037844387,
+     0.5000000000000001,
+     -0.0
+    ]
+   ],
+   "rest_orientations": [
+    [
+     0.612023079990206,
+     -0.6127211501823018,
+     0.35294862157724455,
+     0.35415753189266186
+    ],
+    [
+     -0.9999712113807891,
+     -1.4395907451923754e-05,
+     -4.491945957639791e-05,
+     -0.007557592846741346
+    ]
+   ],
+   "note": "every physical part is its own unit: its size is within the scale tolerance of the nominal dims, its mass inside the range below; its centre of mass may sit off the part-frame origin (the centre of its bounding box) by up to com_offset_fraction_max of each half-extent along each part axis, and its friction coefficients lie anywhere in the tolerance ranges",
+   "com_offset_fraction_max": [
+    0.16,
+    0.25,
+    0.26
+   ]
+  },
+  "tee": {
+   "dims": [
+    0.061599999999999995,
+    0.0399,
+    0.030799999999999998
+   ],
+   "mass_range_kg": [
+    0.06,
+    0.16
+   ],
+   "crush_load_n": 20.0,
+   "symmetry_quats": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     6.123233995736766e-17,
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "rest_orientations": [
+    [
+     7.144913005361127e-05,
+     -0.9999992430550371,
+     0.0011985939065602413,
+     -1.4769760371024154e-07
+    ],
+    [
+     -0.7070904526343553,
+     0.7070904526343553,
+     -0.004773107828495493,
+     0.004773107828495493
+    ],
+    [
+     0.6485702313248689,
+     0.6455886012512818,
+     -0.28847080424093785,
+     0.2817025083598049
+    ],
+    [
+     -0.707105350580473,
+     -0.707105350580473,
+     -0.001396525856043107,
+     -0.001396525856043107
+    ],
+    [
+     0.495401469904887,
+     0.5053569789801607,
+     -0.4945849870508055,
+     0.5045567104321153
+    ]
+   ],
+   "note": "every physical part is its own unit: its size is within the scale tolerance of the nominal dims, its mass inside the range below; its centre of mass may sit off the part-frame origin (the centre of its bounding box) by up to com_offset_fraction_max of each half-extent along each part axis, and its friction coefficients lie anywhere in the tolerance ranges",
+   "com_offset_fraction_max": [
+    0.08,
+    0.22,
+    0.25
+   ]
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "direction": "higher",
+ "full_at": 1.0,
+ "metric": "reorientation_score",
+ "note": "reorientation_score is the mean over the 12 hidden episodes of the cell's episode_score (the mean of the per-target credits, each the hold-window mean orientation error inside the 0.15/0.50 rad bands; a drop or protective stop ends the episode with the rest at 0), already on [0, 1]; ratio = score / value, reward = clamp(ratio / full_at, 0, 1).",
+ "source": "the reference solution (solution/: the predictive-sampling MPC, token-gated ground truth _gt) on the fixed hidden set of tests/hidden/seeds.json (12 objects, 6 shapes x 2, selected by the pre-registered rule of tests/hidden/selection.json (rule version 2, amendment 1): candidates from OS entropy admitted when the frozen oracle completes them at >= 0.95; the selection fleet runs of 2026-11-30, mean over the 12 chosen = 0.9943). One full verify of its submission in a fresh sandbox of the task image in the separate verifier's layout (`ale validate`, run validate-b7394c7a, 2026-11-30, 8 vCPUs) scored every episode: 12 completed of 12, 47/48 targets at credit >= 0.9, no drops and no protective stops; measured reorientation_score = 0.994314019134984, identical to the selection-run mean as the deterministic oracle repeats exactly. full_at 1.0: the reference is deterministic on the set, so the anchor is the measured value.",
+ "value": 0.994314019134984
+}

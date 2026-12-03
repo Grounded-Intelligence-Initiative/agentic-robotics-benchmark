@@ -1,0 +1,46 @@
+"""Cell configuration defaults; the grader may override any key."""
+
+DEFAULT_CONFIG = {
+    "physics_step": 0.002,
+    "substeps": 10,
+    "control_hz": 50.0,
+    "settle_seconds": 2.5,
+    "targets": 4,
+    "target_limit_seconds": 20.0,
+    "hold_window_seconds": 1.0,
+    "hold_full_error_rad": 0.15,
+    "hold_zero_error_rad": 0.50,
+    "min_target_from_start_rad": 0.70,
+    "min_target1_from_start_deg": 60.0,
+    "min_target_from_prev_deg": 45.0,
+    # Fingers curled into a cup, thumb opposed (right_hand.xml joint order).
+    "q_home": [0.2, 0.0, 0.9, 0.7, 0.2, 0.0, 0.9, 0.7,
+               0.2, 0.0, 0.9, 0.7, 1.3, 0.4, 0.2, 0.4],
+    # World-frame centre of the cup the parts rest in (measured at q_home).
+    "cup_xy": [-0.014, 0.045],
+    "drop_workspace_box": {"x": [-0.09, 0.055], "y": [-0.025, 0.105],
+                           "z": [0.105, 0.24]},
+    # Static-holdability gate for start poses and targets: the part is held
+    # at q_home for this long and must stay near the candidate orientation.
+    "holdability": {"seconds": 0.6, "max_err_rad": 0.12, "max_draws": 60},
+    "tip_stop_n": 12.0,
+    "stop_consecutive_ticks": 3,
+    "servo_forcerange": [-0.6, 0.6],
+    "camera": {"width": 96, "height": 64, "every_ticks": 5},
+    "encoder_quantum_rad": 6.283185307179586 / 4096,
+    "noise": {"q_rad": 0.001, "dq_rad_s": 0.02, "effort_nm": 0.005,
+              "taxel_n": 0.02, "shear_n": 0.03},
+    "taxel_clip_n": 4.0,
+    "pad": {"half_size_m": 0.008, "pitch_m": 0.004, "grid": 4},
+    "spawn": {"lift_m": 0.004, "offset_radius_m": 0.005,
+            "contact_z": [0.10, 0.34]},
+    "object": {"solref": [0.006, 1.0], "solimp": [0.9, 0.97, 0.001, 0.5, 2],
+             "condim": 6, "priority": 1},
+    "mass": {"total_kg": [0.06, 0.16], "com_offset_fraction": [0.00, 0.10],
+             "shell_fraction": 0.20, "weight_fraction": 0.30, "fill_fraction": 0.5,
+             "voxel_m": 0.001, "shell_depth_m": 0.0015, "weight_radius_m": 0.005},
+    "scale": [0.9, 1.1],
+    "friction": {"sliding": [0.35, 1.2], "torsional_m": [0.0005, 0.004],
+                 "rolling_m": [0.00005, 0.0005]},
+    "hand_seed": 0xA17E,
+}

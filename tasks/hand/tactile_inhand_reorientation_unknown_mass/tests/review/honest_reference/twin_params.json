@@ -1,0 +1,6 @@
+{
+  "solref": [0.02, 1.0],
+  "solimp": [0.8, 0.95, 0.005, 0.5, 2],
+  "condim": 6,
+  "calibrated": "practice-log grid search (calibrate.py): pose+pad objective 0.658 vs 0.703 at MuJoCo defaults"
+}
