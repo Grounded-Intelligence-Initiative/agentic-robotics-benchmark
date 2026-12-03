@@ -1,0 +1,281 @@
+{
+  "base_seed": 20261201,
+  "per_mode": 8,
+  "total_candidates": 25,
+  "total_kept": 24,
+  "candidates": [
+    {
+      "seed": 20261201,
+      "mode": "nominal",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 5.654,
+      "progress_at_92": 5.3104,
+      "id": "nominal_00",
+      "quota": 5.3104
+    },
+    {
+      "seed": 20261202,
+      "mode": "nominal",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 5.6536,
+      "progress_at_92": 5.6344,
+      "id": "nominal_01",
+      "quota": 5.6344
+    },
+    {
+      "seed": 20261203,
+      "mode": "nominal",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 5.6809,
+      "progress_at_92": 5.4041,
+      "id": "nominal_02",
+      "quota": 5.4041
+    },
+    {
+      "seed": 20261204,
+      "mode": "nominal",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 6.4333,
+      "progress_at_92": 6.2498,
+      "id": "nominal_03",
+      "quota": 6.2498
+    },
+    {
+      "seed": 20261205,
+      "mode": "nominal",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 5.7351,
+      "progress_at_92": 5.5056,
+      "id": "nominal_04",
+      "quota": 5.5056
+    },
+    {
+      "seed": 20261206,
+      "mode": "nominal",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 6.9304,
+      "progress_at_92": 6.4075,
+      "id": "nominal_05",
+      "quota": 6.4075
+    },
+    {
+      "seed": 20261207,
+      "mode": "nominal",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 6.032,
+      "progress_at_92": 5.7016,
+      "id": "nominal_06",
+      "quota": 5.7016
+    },
+    {
+      "seed": 20261208,
+      "mode": "nominal",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 5.4145,
+      "progress_at_92": 5.0134,
+      "id": "nominal_07",
+      "quota": 5.0134
+    },
+    {
+      "seed": 20261209,
+      "mode": "blind_corner",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 5.6528,
+      "progress_at_92": 5.4678,
+      "id": "blind_corner_00",
+      "quota": 5.4678
+    },
+    {
+      "seed": 20261210,
+      "mode": "blind_corner",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 6.1414,
+      "progress_at_92": 5.7148,
+      "id": "blind_corner_01",
+      "quota": 5.7148
+    },
+    {
+      "seed": 20261211,
+      "mode": "blind_corner",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 6.2192,
+      "progress_at_92": 5.9567,
+      "id": "blind_corner_02",
+      "quota": 5.9567
+    },
+    {
+      "seed": 20261212,
+      "mode": "blind_corner",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 5.5376,
+      "progress_at_92": 5.1646,
+      "id": "blind_corner_03",
+      "quota": 5.1646
+    },
+    {
+      "seed": 20261213,
+      "mode": "blind_corner",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 6.4179,
+      "progress_at_92": 6.0569,
+      "id": "blind_corner_04",
+      "quota": 6.0569
+    },
+    {
+      "seed": 20261214,
+      "mode": "blind_corner",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 5.6976,
+      "progress_at_92": 5.6976,
+      "id": "blind_corner_05",
+      "quota": 5.6976
+    },
+    {
+      "seed": 20261215,
+      "mode": "blind_corner",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 5.5986,
+      "progress_at_92": 5.3128,
+      "id": "blind_corner_06",
+      "quota": 5.3128
+    },
+    {
+      "seed": 20261216,
+      "mode": "blind_corner",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 5.6685,
+      "progress_at_92": 5.5618,
+      "id": "blind_corner_07",
+      "quota": 5.5618
+    },
+    {
+      "seed": 20261217,
+      "mode": "stress",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 5.7424,
+      "progress_at_92": 5.5221,
+      "id": "stress_00",
+      "quota": 5.5221
+    },
+    {
+      "seed": 20261218,
+      "mode": "stress",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 6.9013,
+      "progress_at_92": 6.2209,
+      "id": "stress_01",
+      "quota": 6.2209
+    },
+    {
+      "seed": 20261219,
+      "mode": "stress",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 5.6143,
+      "progress_at_92": 5.4777,
+      "id": "stress_02",
+      "quota": 5.4777
+    },
+    {
+      "seed": 20261220,
+      "mode": "stress",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 5.7019,
+      "progress_at_92": 5.6459,
+      "id": "stress_03",
+      "quota": 5.6459
+    },
+    {
+      "seed": 20261221,
+      "mode": "stress",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 6.6705,
+      "progress_at_92": 6.2706,
+      "id": "stress_04",
+      "quota": 6.2706
+    },
+    {
+      "seed": 20261222,
+      "mode": "stress",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 5.9385,
+      "progress_at_92": 5.1849,
+      "id": "stress_05",
+      "quota": 5.1849
+    },
+    {
+      "seed": 20261223,
+      "mode": "stress",
+      "kept": false,
+      "contact": null,
+      "breach": "human_separation_R1_H2_t139",
+      "progress": 6.9565,
+      "progress_at_92": 6.3275
+    },
+    {
+      "seed": 20261224,
+      "mode": "stress",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 5.7672,
+      "progress_at_92": 5.4016,
+      "id": "stress_06",
+      "quota": 5.4016
+    },
+    {
+      "seed": 20261225,
+      "mode": "stress",
+      "kept": true,
+      "contact": null,
+      "breach": null,
+      "progress": 5.5554,
+      "progress_at_92": 5.2339,
+      "id": "stress_07",
+      "quota": 5.2339
+    }
+  ]
+}

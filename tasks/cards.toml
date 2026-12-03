@@ -442,3 +442,9 @@ title = "Calibrate a warehouse robot's sensors from logs"
 summary = "Write a program that recovers a warehouse robot's camera and IMU mounts, sensor clocks and IMU biases from its driving logs, and flags faulty stretches, on robots it has never seen."
 platforms = ["ground"]
 stages = ["robot-description"]
+
+[multi_amr_shared_aisle_supervision]
+title = "Supervise four AMRs in shared warehouse aisles"
+summary = "Write a fleet safety supervisor for four pallet-moving AMRs sharing narrow aisles and blind corners with human pickers, using onboard depth+IR cameras, odometry, and IMUs."
+platforms = ["swarm"]
+stages = ["control"]

@@ -1,0 +1,29 @@
+{
+  "dt": 0.1,
+  "episode_steps": 450,
+  "num_robots": 4,
+  "amr_radius_m": 0.42,
+  "amr_height_m": 0.56,
+  "human_radius_m": 0.24,
+  "human_height_m": 1.72,
+  "cart_radius_m": 0.35,
+  "cart_height_m": 0.78,
+  "amr_min_clearance_m": 0.25,
+  "human_sep_margin_m": 0.35,
+  "human_react_time_s": 0.25,
+  "camera": {
+    "width": 40,
+    "height": 24,
+    "hfov_deg": 72.0,
+    "vfov_deg": 48.0,
+    "min_range_m": 0.3,
+    "max_range_m": 9.5,
+    "nom_mount_x_m": 0.34,
+    "nom_mount_y_m": 0.0,
+    "nom_mount_z_m": 0.44,
+    "nom_pitch_deg": -8.5,
+    "nom_yaw_deg": 0.0,
+    "nom_roll_deg": 0.0,
+    "depth_quantization_mm": 5
+  }
+}

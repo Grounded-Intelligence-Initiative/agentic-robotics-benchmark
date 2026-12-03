@@ -1,0 +1,26 @@
+{
+ "fingerprint": "4b8b3489c92bcbf516efc3bb62281a7147570d8a834c9586ff70ba1df3df6dcf",
+ "math": {
+  "big": "9968afeae53390ad",
+  "exp_float32": "4c9bb42f51bc00ae",
+  "exp_float64": "b0635304a0b9c85d",
+  "lin_12": "3fda1fa4f3bc102b",
+  "lin_512": "c91057bf85162f88",
+  "lin_64": "54f672a84e533f20",
+  "red_float32_4096": "0ce92e1c44af9caa",
+  "red_float32_64": "5d4bbaafe933d1bb",
+  "red_float32_7": "30756aedce7bbbf7",
+  "red_float32_781": "9c51a5a2513bac78",
+  "red_float64_4096": "eac5f7eb86ef0290",
+  "red_float64_64": "c0b8a91e4a67e4ad",
+  "red_float64_7": "1db13824e787581b",
+  "red_float64_781": "77a37cecdb04d955",
+  "scipy": "b6270f74efd6f321",
+  "trig_float32": "65354b9e9ea57c08",
+  "trig_float64": "fec7f2ec1b6796f2"
+ },
+ "seed": 20261201,
+ "simulation": "f8e6e812eeb70a8498facef13449904d1eaa726a1c9e32f796d59f3ee4fa407a",
+ "steps": 120,
+ "what": "sha256 of multi-AMR simulation trajectory + NumPy/SciPy math under controller whitelist env"
+}

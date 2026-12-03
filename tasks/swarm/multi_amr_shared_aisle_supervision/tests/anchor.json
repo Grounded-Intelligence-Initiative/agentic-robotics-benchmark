@@ -1,0 +1,8 @@
+{
+  "metric": "safe_delivery_completion_rate",
+  "direction": "higher",
+  "value": 0.9583333333333334,
+  "full_at": 0.95,
+  "source": "ale validate ../../tasks/swarm/multi_amr_shared_aisle_supervision (run validate-aaade37e): reference supervisor (solution/supervisor.py) measured safe_delivery_completion_rate = 0.9583333333333334 (23/24 shifts, 0 contacts, 0 breaches) on tests/hidden/episodes.json.",
+  "note": "Fraction of the 24 fixed hidden shifts succeeding with zero contacts, zero safety breaches, and continuous delivery progress >= quota_progress (reference progress at t = 413, 41.4 s / 92% of the 45 s shift), multiplied by 0.5**breached_shifts (0.0 on any contact or pallet spill). full_at = 0.95 provides a 1-of-24 episode margin."
+}

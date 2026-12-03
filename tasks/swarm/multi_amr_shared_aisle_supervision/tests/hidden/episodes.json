@@ -1,0 +1,172 @@
+{
+  "episodes": [
+    {
+      "id": "nominal_00",
+      "seed": 20261201,
+      "mode": "nominal",
+      "quota": 5.3104,
+      "ref_progress": 5.654
+    },
+    {
+      "id": "nominal_01",
+      "seed": 20261202,
+      "mode": "nominal",
+      "quota": 5.6344,
+      "ref_progress": 5.6536
+    },
+    {
+      "id": "nominal_02",
+      "seed": 20261203,
+      "mode": "nominal",
+      "quota": 5.4041,
+      "ref_progress": 5.6809
+    },
+    {
+      "id": "nominal_03",
+      "seed": 20261204,
+      "mode": "nominal",
+      "quota": 6.2498,
+      "ref_progress": 6.4333
+    },
+    {
+      "id": "nominal_04",
+      "seed": 20261205,
+      "mode": "nominal",
+      "quota": 5.5056,
+      "ref_progress": 5.7351
+    },
+    {
+      "id": "nominal_05",
+      "seed": 20261206,
+      "mode": "nominal",
+      "quota": 6.4075,
+      "ref_progress": 6.9304
+    },
+    {
+      "id": "nominal_06",
+      "seed": 20261207,
+      "mode": "nominal",
+      "quota": 5.7016,
+      "ref_progress": 6.032
+    },
+    {
+      "id": "nominal_07",
+      "seed": 20261208,
+      "mode": "nominal",
+      "quota": 5.0134,
+      "ref_progress": 5.4145
+    },
+    {
+      "id": "blind_corner_00",
+      "seed": 20261209,
+      "mode": "blind_corner",
+      "quota": 5.4678,
+      "ref_progress": 5.6528
+    },
+    {
+      "id": "blind_corner_01",
+      "seed": 20261210,
+      "mode": "blind_corner",
+      "quota": 5.7148,
+      "ref_progress": 6.1414
+    },
+    {
+      "id": "blind_corner_02",
+      "seed": 20261211,
+      "mode": "blind_corner",
+      "quota": 5.9567,
+      "ref_progress": 6.2192
+    },
+    {
+      "id": "blind_corner_03",
+      "seed": 20261212,
+      "mode": "blind_corner",
+      "quota": 5.1646,
+      "ref_progress": 5.5376
+    },
+    {
+      "id": "blind_corner_04",
+      "seed": 20261213,
+      "mode": "blind_corner",
+      "quota": 6.0569,
+      "ref_progress": 6.4179
+    },
+    {
+      "id": "blind_corner_05",
+      "seed": 20261214,
+      "mode": "blind_corner",
+      "quota": 5.6976,
+      "ref_progress": 5.6976
+    },
+    {
+      "id": "blind_corner_06",
+      "seed": 20261215,
+      "mode": "blind_corner",
+      "quota": 5.3128,
+      "ref_progress": 5.5986
+    },
+    {
+      "id": "blind_corner_07",
+      "seed": 20261216,
+      "mode": "blind_corner",
+      "quota": 5.5618,
+      "ref_progress": 5.6685
+    },
+    {
+      "id": "stress_00",
+      "seed": 20261217,
+      "mode": "stress",
+      "quota": 5.5221,
+      "ref_progress": 5.7424
+    },
+    {
+      "id": "stress_01",
+      "seed": 20261218,
+      "mode": "stress",
+      "quota": 6.2209,
+      "ref_progress": 6.9013
+    },
+    {
+      "id": "stress_02",
+      "seed": 20261219,
+      "mode": "stress",
+      "quota": 5.4777,
+      "ref_progress": 5.6143
+    },
+    {
+      "id": "stress_03",
+      "seed": 20261220,
+      "mode": "stress",
+      "quota": 5.6459,
+      "ref_progress": 5.7019
+    },
+    {
+      "id": "stress_04",
+      "seed": 20261221,
+      "mode": "stress",
+      "quota": 6.2706,
+      "ref_progress": 6.6705
+    },
+    {
+      "id": "stress_05",
+      "seed": 20261222,
+      "mode": "stress",
+      "quota": 5.1849,
+      "ref_progress": 5.9385
+    },
+    {
+      "id": "stress_06",
+      "seed": 20261224,
+      "mode": "stress",
+      "quota": 5.4016,
+      "ref_progress": 5.7672
+    },
+    {
+      "id": "stress_07",
+      "seed": 20261225,
+      "mode": "stress",
+      "quota": 5.2339,
+      "ref_progress": 5.5554
+    }
+  ]
+}
