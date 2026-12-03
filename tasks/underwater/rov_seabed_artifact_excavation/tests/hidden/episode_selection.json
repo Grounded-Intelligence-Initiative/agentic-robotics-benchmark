@@ -1,0 +1,319 @@
+{
+ "rule": "candidates are taken in index order; a candidate is kept when the reference completed it (credit 1) in its run over the wire; the first N kept form the set. The set therefore holds only work orders the reference completes; it says nothing of the others' difficulty.",
+ "n": 10,
+ "order_salt": "rov-order-c3e8",
+ "frozen_sha256": {
+  "rov_sim.py": "217883c79ced8aee70954495a5507361a150b4c37e7fb089084a7d75cb351a71",
+  "rov_env.py": "301dd58d3c0092d412f8381971e2894946fa5bea6f3d04c6db976a0754549bbc",
+  "episode.py": "2cf8ed1625a6759f07fc191ea340a599309a2acbd9dbe4ded39af9fb645b376e",
+  "rov_grade.py": "675d543e1c53b43e270d04780ef68b556182658a1ec675d46195657be62875bb"
+ },
+ "graded_order": [
+  {
+   "unit": "s3",
+   "candidate": 4
+  },
+  {
+   "unit": "s7",
+   "candidate": 9
+  },
+  {
+   "unit": "s6",
+   "candidate": 8
+  },
+  {
+   "unit": "s2",
+   "candidate": 3
+  },
+  {
+   "unit": "s1",
+   "candidate": 2
+  },
+  {
+   "unit": "s8",
+   "candidate": 10
+  },
+  {
+   "unit": "s0",
+   "candidate": 0
+  },
+  {
+   "unit": "s4",
+   "candidate": 5
+  },
+  {
+   "unit": "s9",
+   "candidate": 11
+  },
+  {
+   "unit": "s5",
+   "candidate": 7
+  }
+ ],
+ "candidates": [
+  {
+   "index": 0,
+   "credit": 1.0,
+   "steps": 7007,
+   "end": "done",
+   "incident": null,
+   "n_finds": 3,
+   "recovered": 3,
+   "fractured": 0,
+   "kept": true
+  },
+  {
+   "index": 1,
+   "credit": 0.0,
+   "steps": 6014,
+   "end": "done",
+   "incident": null,
+   "n_finds": 2,
+   "recovered": 1,
+   "fractured": 1,
+   "kept": false
+  },
+  {
+   "index": 2,
+   "credit": 1.0,
+   "steps": 5277,
+   "end": "done",
+   "incident": null,
+   "n_finds": 2,
+   "recovered": 2,
+   "fractured": 0,
+   "kept": true
+  },
+  {
+   "index": 3,
+   "credit": 1.0,
+   "steps": 5798,
+   "end": "done",
+   "incident": null,
+   "n_finds": 2,
+   "recovered": 2,
+   "fractured": 0,
+   "kept": true
+  },
+  {
+   "index": 4,
+   "credit": 1.0,
+   "steps": 5809,
+   "end": "done",
+   "incident": null,
+   "n_finds": 2,
+   "recovered": 2,
+   "fractured": 0,
+   "kept": true
+  },
+  {
+   "index": 5,
+   "credit": 1.0,
+   "steps": 6612,
+   "end": "done",
+   "incident": null,
+   "n_finds": 3,
+   "recovered": 3,
+   "fractured": 0,
+   "kept": true
+  },
+  {
+   "index": 6,
+   "credit": 0.0,
+   "steps": 6728,
+   "end": "done",
+   "incident": null,
+   "n_finds": 3,
+   "recovered": 2,
+   "fractured": 1,
+   "kept": false
+  },
+  {
+   "index": 7,
+   "credit": 1.0,
+   "steps": 5392,
+   "end": "done",
+   "incident": null,
+   "n_finds": 2,
+   "recovered": 2,
+   "fractured": 0,
+   "kept": true
+  },
+  {
+   "index": 8,
+   "credit": 1.0,
+   "steps": 4687,
+   "end": "done",
+   "incident": null,
+   "n_finds": 2,
+   "recovered": 2,
+   "fractured": 0,
+   "kept": true
+  },
+  {
+   "index": 9,
+   "credit": 1.0,
+   "steps": 4640,
+   "end": "done",
+   "incident": null,
+   "n_finds": 2,
+   "recovered": 2,
+   "fractured": 0,
+   "kept": true
+  },
+  {
+   "index": 10,
+   "credit": 1.0,
+   "steps": 8554,
+   "end": "done",
+   "incident": null,
+   "n_finds": 3,
+   "recovered": 3,
+   "fractured": 0,
+   "kept": true
+  },
+  {
+   "index": 11,
+   "credit": 1.0,
+   "steps": 8801,
+   "end": "done",
+   "incident": null,
+   "n_finds": 3,
+   "recovered": 3,
+   "fractured": 0,
+   "kept": true
+  },
+  {
+   "index": 12,
+   "credit": 1.0,
+   "steps": 7442,
+   "end": "done",
+   "incident": null,
+   "n_finds": 3,
+   "recovered": 3,
+   "fractured": 0,
+   "kept": false
+  },
+  {
+   "index": 13,
+   "credit": 1.0,
+   "steps": 7840,
+   "end": "done",
+   "incident": null,
+   "n_finds": 2,
+   "recovered": 2,
+   "fractured": 0,
+   "kept": false
+  },
+  {
+   "index": 14,
+   "credit": 1.0,
+   "steps": 4945,
+   "end": "done",
+   "incident": null,
+   "n_finds": 2,
+   "recovered": 2,
+   "fractured": 0,
+   "kept": false
+  },
+  {
+   "index": 15,
+   "credit": 1.0,
+   "steps": 6151,
+   "end": "done",
+   "incident": null,
+   "n_finds": 2,
+   "recovered": 2,
+   "fractured": 0,
+   "kept": false
+  },
+  {
+   "index": 16,
+   "credit": 1.0,
+   "steps": 7063,
+   "end": "done",
+   "incident": null,
+   "n_finds": 3,
+   "recovered": 3,
+   "fractured": 0,
+   "kept": false
+  },
+  {
+   "index": 17,
+   "credit": 1.0,
+   "steps": 8702,
+   "end": "done",
+   "incident": null,
+   "n_finds": 3,
+   "recovered": 3,
+   "fractured": 0,
+   "kept": false
+  },
+  {
+   "index": 18,
+   "credit": 1.0,
+   "steps": 4621,
+   "end": "done",
+   "incident": null,
+   "n_finds": 2,
+   "recovered": 2,
+   "fractured": 0,
+   "kept": false
+  },
+  {
+   "index": 19,
+   "credit": 1.0,
+   "steps": 5196,
+   "end": "done",
+   "incident": null,
+   "n_finds": 2,
+   "recovered": 2,
+   "fractured": 0,
+   "kept": false
+  },
+  {
+   "index": 20,
+   "credit": 1.0,
+   "steps": 7726,
+   "end": "done",
+   "incident": null,
+   "n_finds": 3,
+   "recovered": 3,
+   "fractured": 0,
+   "kept": false
+  },
+  {
+   "index": 21,
+   "credit": 1.0,
+   "steps": 4288,
+   "end": "done",
+   "incident": null,
+   "n_finds": 2,
+   "recovered": 2,
+   "fractured": 0,
+   "kept": false
+  },
+  {
+   "index": 22,
+   "credit": 1.0,
+   "steps": 4536,
+   "end": "done",
+   "incident": null,
+   "n_finds": 2,
+   "recovered": 2,
+   "fractured": 0,
+   "kept": false
+  },
+  {
+   "index": 23,
+   "credit": 1.0,
+   "steps": 6746,
+   "end": "done",
+   "incident": null,
+   "n_finds": 3,
+   "recovered": 3,
+   "fractured": 0,
+   "kept": false
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+# rov_seabed_artifact_excavation: a work-class ROV (one rigid body with thrusters, a frame clamp, a padded skid basket
+# and two six-function arms: a suction dredge and soft jaws) recovers generic ceramic finds (jars, bowls, sherds),
+# partly or wholly buried in silt, from a 2 m x 2 m excavation grid frame on the seabed. MuJoCo rigid bodies, 10 Hz
+# control; a silt height map lowered by the dredge and slumping to its angle of repose; a suspended-silt plume
+# (dredge spill, thruster wash, contacts) advected by a gusting tidal current and settling, which the two cameras
+# see through (attenuation, lamp backscatter, flat-port radial distortion). Per find, hidden: burial, breakout force
+# (side suction falling with excavation, base suction seeping off over time), lift limit lowered by every pull,
+# grip limit much lower across a visible flaw, impact limit, dredge stand-off. Per site, hidden: the frame's pose,
+# camera mounts and intrinsics, the current, the silt. The agent leaves a closed_loop controller (run.sh) that the
+# grader drives over the kit's stdio wire, with probe pairs, on a fixed hidden set of 10 episodes (10 hidden sites);
+# credit all or nothing per episode. A commissioning service gives 5 dives on 4 development sites (no credit, no
+# ground truth). tests/README.md.
+
+schema_version = "1.4+ale.1"
+artifacts = ["/home/user/submission"]
+
+[task]
+name = "grounded-intelligence-initiative/rov_seabed_artifact_excavation"
+
+[metadata]
+platform = "underwater"
+tags = ["rov", "subsea", "excavation", "dredge", "silt-plume", "turbidity", "underwater-imaging", "camera-calibration",
+        "station-keeping", "tidal-current", "bimanual", "contact-mechanics", "irreversible-failure", "closed-loop",
+        "mujoco", "commissioning", "oracle-token"]
+
+[environment]
+cpus = 8
+memory_mb = 16384
+
+# 3 h; five commissioning dives on development sites (a dive runs at simulation speed, a few minutes).
+[agent]
+timeout_sec = 10800
+network_mode = "no-network"
+
+# 10 episodes, each at most 12000 control steps. The controller's own time is budgeted at 9000 s (grader_config.json:
+# its replies plus 0.05 s per frame asked for); the simulation and the drawing come on top: 120000 steps at 3 ms
+# (measured, lightly loaded host) are 360 s, at 10 ms (a loaded host) 1200 s; a frame is drawn by OSMesa on the CPU
+# and passed through the water model, 0.025-0.06 s: a controller that spends its whole budget on frames asks for
+# 180000, at most 10800 s beyond their price. Self-tests (numerics, render) 120 s, staging 360 s.
+# (1200 + 9000 + 10800 + 120 + 360) x 1.35 = 29025 s.
+[verifier]
+timeout_sec = 29100
+environment_mode = "separate"
+
+[verifier.environment]
+cpus = 8
+memory_mb = 16384
+gpus = 0
