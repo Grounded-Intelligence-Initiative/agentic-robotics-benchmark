@@ -1,0 +1,47 @@
+{
+ "camera": "wrist_right",
+ "width": 640,
+ "height": 480,
+ "intrinsics": {
+  "width": 640,
+  "height": 480,
+  "fx": 376.72453850819767,
+  "fy": 376.72453850819767,
+  "cx": 319.5,
+  "cy": 239.5,
+  "fovy_deg": 65.0
+ },
+ "pose_in_site": {
+  "position": [
+   -2.072792101271327,
+   15.157690181358205,
+   1.1366699703412764
+  ],
+  "rotation": [
+   [
+    0.7421631335724217,
+    0.12123157573901132,
+    -0.6591637036501624
+   ],
+   [
+    0.6702189638610776,
+    -0.13328983709133707,
+    0.7300961305260751
+   ],
+   [
+    0.0006508816685784624,
+    -0.9836344465155745,
+    -0.18017450424811027
+   ]
+  ]
+ },
+ "sim_time": 1385.67,
+ "exposure_gain": 3.817,
+ "depth_unit_m": 0.001,
+ "depth_invalid_value": 0,
+ "files": {
+  "rgb": "17_mixing_point_hook_with_the_alarm_wrist_right_rgb.png",
+  "depth_mm": "17_mixing_point_hook_with_the_alarm_wrist_right_depth_mm.png"
+ },
+ "what": "mixing point hook with the alarm"
+}

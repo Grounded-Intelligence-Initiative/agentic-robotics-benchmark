@@ -1,0 +1,8 @@
+{
+ "metric": "recovery_score",
+ "direction": "higher",
+ "value": 1.0,
+ "full_at": 0.98,
+ "source": "measured: the oracle's recovery_score 1.0 in ale validate's oracle pass (validate-3b16a4b0, engine bfb7505, 2026-11-29): the privileged reference program (solution/, tests/mine_cell/reference.py) on the fixed hidden set (tests/hidden/seeds.json), every episode at 10.0 points (ready at 8592, 7647 and 9151 s simulated, tests/review/reference_runs.md)",
+ "note": "recovery_score is on [0, 1]: the episode mean of the cell's stage score (the recovery's points less the charges, over 10), an episode with a safety violation scoring 0. full_at 0.98: a full reward needs a mean of 9.8 points over the three episodes, so a slower ready report (the time item) or a small charge still saturates while a missed item does not."
+}

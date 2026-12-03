@@ -1,0 +1,70 @@
+# coal_heading_gas_discharge_and_power_restoration (Physical Execution, humanoid; built 2026-11-28 by Yuanfang Peng).
+#
+# A humanoid robot at work in a coal mine (Elon Musk has named mining among the likely first jobs of Tesla's Optimus;
+# a Unitree G1 stands in for such a robot): a coal heading after its auxiliary fan stopped; one Unitree G1 humanoid (29 DoF, Dex3-1 hands, a telescopic sampling
+# pole, a laser methane sampler and a portable methane alarm on its belt) is the mine's ventilation and gas worker for
+# the recovery of the 3105 return gate road (a rectangular coal heading 150 to 250 m long, its auxiliary fan in the
+# intake, a flexible duct through the crosscut's ventilation doors). The fan stopped more than two hours ago; the gas
+# has filled the heading, layered under the roof and in the cavities of old roof falls. The recovery follows the
+# mine's discharge measures after the Coal Mine Safety Regulations (2025): power cut and locked out on the discharge's
+# path (F0, R1, R2: isolator handles and lockout flaps), the dispatcher's withdrawal, the stoppage's cause found and
+# fixed at the fan station (an overload trip with the starter's selector at manual, a lost main supply with the
+# standby's isolator open, or the duct come off the tee's outlet), the portable alarm hung at the mixing point with the
+# pole, the limited discharge through the tee's two handwheel valves (the mixed air below 1.5 %; blowing it out all
+# at once is a safety violation), the changeover test, the heading inspected with the pole (the roof layer, the
+# sensors compared, the roof cavities found and blown out with compressed-air ejectors), power back from the outside
+# in after the 20 m checks, the
+# report. The cause, the gas, the cavities, the drifting sensor, the heading's layout and its installation tolerances
+# differ every episode. The agent delivers recovery.py (solve(cell): a program over the cell's JSON-lines RPC, no truth
+# on the wire), run as an unprivileged account on the 3 episodes of a fixed hidden set (tests/hidden/seeds.json) of the
+# grader's MuJoCo cell, in a separate verifier sandbox that holds the submission and nothing else of the agent's.
+# Score = the mean over the episodes of the recovery's points (procedure, ventilation, airflow, cavities, power, report,
+# time) less the charges, / 10, an episode with a safety violation scoring 0. There is no practice cell: the agent
+# prepares the program from the mine's measures, the regulations, the equipment manuals, the cell manual, the cell's
+# describe() output, survey photos of two other headings and the robot's model. The oracle submits the privileged
+# reference program with a token, on the same hidden episodes. Grader knobs live in tests/grader_config.json.
+
+schema_version = "1.4+ale.1"
+# Where the agent leaves its work (recovery.py and its helper modules).
+artifacts = ["/home/user/submission"]
+
+[task]
+name = "grounded-intelligence-initiative/coal_heading_gas_discharge_and_power_restoration"
+
+[metadata]
+# One of the benchmark's platform keys (tasks/platforms.json); the folder lives at tasks/humanoid/<name>/. The metric
+# (recovery_score, higher) lives in tests/anchor.json.
+platform = "humanoid"
+tags = ["coal-mine", "methane", "ventilation", "process-control", "humanoid", "unitree-g1", "mobile-manipulation",
+        "mujoco", "code-as-policy", "camera-only", "rgbd", "diagnosis", "zero-shot", "hidden-set"]
+
+[environment]
+cpus = 8
+memory_mb = 16384
+
+# setup (no field: the engine bounds it at a fixed 1800 s): the agent's givens (seconds). [agent] timeout_sec: 6 h.
+# [verifier] timeout_sec: the import check, then 3 hidden episodes in turn, each a cell build plus the program within its
+# 3600 s program-time cap, which does not count the cell's simulation (10,800 s simulated at most) and rendering (2400
+# frames at most). Measured 2026-11-28 on the development machine (8 CPUs, CPU rendering): a cell build 10 s, 0.2 to
+# 0.5 s per camera frame, 0.03 to 0.25 s of wall clock per simulated second (standing still to walking and working).
+# An episode at the bounds: 3600 + 10,800 x 0.25 + 2400 x 0.5 = about 7500 s; the three, about 22,500 s. 43,200 s
+# leaves about twice that for a slower or loaded grading machine (a timeout gives no score: an infrastructure failure,
+# never the agent's 0).
+[agent]
+timeout_sec = 21600
+network_mode = "no-network"
+
+# Separate verification: the grader runs as root in a fresh verifier sandbox from the task image that the agent never
+# touched, with only the declared artifact (the submission, restored root-owned) in it, so nothing else the agent left
+# (a file, a process, a program planted on root's PATH) reaches it. environment/setup/setup.sh does not run there (no
+# ~/given): tests/test.sh builds the grader's root-owned copy of the givens (/opt/arb) itself, from
+# tests/setup_payload/ and the image's robot model and survey photos. The agent's program runs during verify, so the
+# verifier gets the agent's resources (CPU rendering: no GPU).
+[verifier]
+timeout_sec = 43200
+environment_mode = "separate"
+
+[verifier.environment]
+cpus = 8
+memory_mb = 16384
+gpus = 0

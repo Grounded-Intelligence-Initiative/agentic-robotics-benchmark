@@ -1,0 +1,47 @@
+{
+ "camera": "head",
+ "width": 640,
+ "height": 480,
+ "intrinsics": {
+  "width": 640,
+  "height": 480,
+  "fx": 432.97146126514167,
+  "fy": 432.97146126514167,
+  "cx": 319.5,
+  "cy": 239.5,
+  "fovy_deg": 58.0
+ },
+ "pose_in_site": {
+  "position": [
+   -27.810727387686775,
+   -17.857143706343745,
+   1.26366310486081
+  ],
+  "rotation": [
+   [
+    -0.0027763384369484784,
+    -0.7384532162853735,
+    0.6742989984440665
+   ],
+   [
+    -0.9999961459507505,
+    0.00205380557966115,
+    -0.0018681451459729738
+   ],
+   [
+    -5.341253832669146e-06,
+    -0.674301586265692,
+    -0.7384560723096822
+   ]
+  ]
+ },
+ "sim_time": 1605.85,
+ "exposure_gain": 3.356,
+ "depth_unit_m": 0.001,
+ "depth_invalid_value": 0,
+ "files": {
+  "rgb": "18_take_btn_starter_main1_left_hand_head_rgb.png",
+  "depth_mm": "18_take_btn_starter_main1_left_hand_head_depth_mm.png"
+ },
+ "what": "take btn_starter_main1 left hand"
+}

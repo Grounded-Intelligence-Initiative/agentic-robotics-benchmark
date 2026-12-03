@@ -1,0 +1,47 @@
+{
+ "camera": "wrist_right",
+ "width": 640,
+ "height": 480,
+ "intrinsics": {
+  "width": 640,
+  "height": 480,
+  "fx": 376.72453850819767,
+  "fy": 376.72453850819767,
+  "cx": 319.5,
+  "cy": 239.5,
+  "fovy_deg": 65.0
+ },
+ "pose_in_site": {
+  "position": [
+   -28.276335630039732,
+   -8.478265929127268,
+   1.073384052135273
+  ],
+  "rotation": [
+   [
+    0.1424831130197265,
+    -0.6319128819385584,
+    0.7618298183612358
+   ],
+   [
+    -0.8502813300344801,
+    0.3158562529174384,
+    0.421018393051599
+   ],
+   [
+    -0.5066756578907292,
+    -0.7077576824966726,
+    -0.4922995435382162
+   ]
+  ]
+ },
+ "sim_time": 315.06,
+ "exposure_gain": 0.988,
+ "depth_unit_m": 0.001,
+ "depth_invalid_value": 0,
+ "files": {
+  "rgb": "12_take_wheel_v_duct_right_hand_wrist_right_rgb.png",
+  "depth_mm": "12_take_wheel_v_duct_right_hand_wrist_right_depth_mm.png"
+ },
+ "what": "take wheel_V_DUCT right hand"
+}
