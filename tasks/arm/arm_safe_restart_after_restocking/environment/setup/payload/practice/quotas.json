@@ -1,0 +1,65 @@
+{
+ "quota_at_s": 90.0,
+ "episodes": [
+  {
+   "episode": 0,
+   "seed": 5559289123764682574,
+   "quota": 2,
+   "family": "A_blocked"
+  },
+  {
+   "episode": 1,
+   "seed": 7334278545915858355,
+   "quota": 2,
+   "family": "B_blocked"
+  },
+  {
+   "episode": 2,
+   "seed": 5896843210688050241,
+   "quota": 4,
+   "family": "clear"
+  },
+  {
+   "episode": 3,
+   "seed": 1783559236025173775,
+   "quota": 4,
+   "family": "low_only"
+  },
+  {
+   "episode": 4,
+   "seed": 3847611137151712093,
+   "quota": 2,
+   "family": "mixed"
+  },
+  {
+   "episode": 5,
+   "seed": 7547333316216318733,
+   "quota": 2,
+   "family": "A_blocked"
+  },
+  {
+   "episode": 6,
+   "seed": 6794818739514934477,
+   "quota": 2,
+   "family": "B_blocked"
+  },
+  {
+   "episode": 7,
+   "seed": 7963154208244604039,
+   "quota": 4,
+   "family": "clear"
+  },
+  {
+   "episode": 8,
+   "seed": 7223147671557477820,
+   "quota": 4,
+   "family": "low_only"
+  },
+  {
+   "episode": 9,
+   "seed": 6636509492071724141,
+   "quota": 6,
+   "family": "mixed"
+  }
+ ]
+}

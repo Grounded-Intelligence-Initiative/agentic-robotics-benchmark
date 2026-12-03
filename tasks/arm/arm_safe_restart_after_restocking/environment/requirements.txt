@@ -1,0 +1,4 @@
+# The task image's Python dependencies — the ONE list. environment/Dockerfile installs it
+# into the py3.12 /opt/venv.
+numpy==2.5.4
+scipy==1.18.1

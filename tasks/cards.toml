@@ -17,6 +17,12 @@ summary = "A Franka Panda must open four wooden puzzle boxes whose lids are held
 platforms = ["arm"]
 stages = ["behavior"]
 
+[arm_safe_restart_after_restocking]
+title = "Restart a UR5e safely after a restock"
+summary = "Write the speed-override guard that lets a UR5e resume a timed shift after an operator restocks its bench, from a wrist depth camera, with people reaching in."
+platforms = ["arm"]
+stages = ["behavior"]
+
 [bimanual_cad_design_from_photos]
 title = "Model a dual-arm unit in CAD"
 summary = "Rebuild the lost CAD of a student-modified dual-arm unit, a column carrying two seven-joint arms, in FreeCAD from a photo set."
