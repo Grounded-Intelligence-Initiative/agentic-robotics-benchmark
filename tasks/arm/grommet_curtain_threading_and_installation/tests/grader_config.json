@@ -1,0 +1,4 @@
+{
+  "max_steps": 7200,
+  "step_timeout_s": 8
+}

@@ -1,0 +1,15 @@
+#usda 1.0
+(
+    defaultPrim = "fr3_duo_with_vision_and_manipulation_kit"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "fr3_duo_with_vision_and_manipulation_kit" (
+    prepend references = @../simulation_assets/mobile_fr3_duo_with_vision_and_manipulation_kit/mobile_fr3_duo_with_vision_and_manipulation_kit.usda@
+    variants = {
+        string Physics = "mujoco"
+    }
+)
+{
+}
