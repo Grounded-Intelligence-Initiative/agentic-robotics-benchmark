@@ -1,0 +1,162 @@
+[
+  {
+    "casting": 277445311548372,
+    "unit": 168357014834958,
+    "ports": 4,
+    "elbow": "helix",
+    "inclination_deg": 0,
+    "steps": 1220
+  },
+  {
+    "casting": 176072324117276,
+    "unit": 125927932753950,
+    "ports": 5,
+    "elbow": "sweep",
+    "inclination_deg": 45,
+    "steps": 1285
+  },
+  {
+    "casting": 183553316628359,
+    "unit": 148503356569689,
+    "ports": 4,
+    "elbow": "offset",
+    "inclination_deg": -90,
+    "steps": 1220
+  },
+  {
+    "casting": 276448682213037,
+    "unit": 61568975268665,
+    "ports": 5,
+    "elbow": "helix",
+    "inclination_deg": 90,
+    "steps": 1285
+  },
+  {
+    "casting": 144430391041823,
+    "unit": 131020590356325,
+    "ports": 4,
+    "elbow": "sweep",
+    "inclination_deg": -45,
+    "steps": 1220
+  },
+  {
+    "casting": 116967060444897,
+    "unit": 178588530809590,
+    "ports": 5,
+    "elbow": "offset",
+    "inclination_deg": 0,
+    "steps": 1285
+  },
+  {
+    "casting": 273698756444746,
+    "unit": 12209191684712,
+    "ports": 4,
+    "elbow": "helix",
+    "inclination_deg": 45,
+    "steps": 1220
+  },
+  {
+    "casting": 172101314932576,
+    "unit": 87939467459323,
+    "ports": 5,
+    "elbow": "sweep",
+    "inclination_deg": -90,
+    "steps": 1285
+  },
+  {
+    "casting": 165511613993523,
+    "unit": 197311694205530,
+    "ports": 4,
+    "elbow": "offset",
+    "inclination_deg": 90,
+    "steps": 1220
+  },
+  {
+    "casting": 232948035193504,
+    "unit": 66361960312116,
+    "ports": 5,
+    "elbow": "helix",
+    "inclination_deg": -45,
+    "steps": 1285
+  },
+  {
+    "casting": 238437969089192,
+    "unit": 184198783925300,
+    "ports": 4,
+    "elbow": "sweep",
+    "inclination_deg": 0,
+    "steps": 1220
+  },
+  {
+    "casting": 140208313395301,
+    "unit": 71878685966778,
+    "ports": 5,
+    "elbow": "offset",
+    "inclination_deg": 45,
+    "steps": 1285
+  },
+  {
+    "casting": 88754736044933,
+    "unit": 159562315750773,
+    "ports": 4,
+    "elbow": "helix",
+    "inclination_deg": -90,
+    "steps": 1220
+  },
+  {
+    "casting": 216402122450854,
+    "unit": 182000737204798,
+    "ports": 5,
+    "elbow": "sweep",
+    "inclination_deg": 90,
+    "steps": 1285
+  },
+  {
+    "casting": 115058129480559,
+    "unit": 111519724978500,
+    "ports": 4,
+    "elbow": "offset",
+    "inclination_deg": -45,
+    "steps": 1220
+  },
+  {
+    "casting": 239722404458939,
+    "unit": 249263692130725,
+    "ports": 5,
+    "elbow": "helix",
+    "inclination_deg": 0,
+    "steps": 1285
+  },
+  {
+    "casting": 244694662676847,
+    "unit": 44534541268383,
+    "ports": 4,
+    "elbow": "sweep",
+    "inclination_deg": 45,
+    "steps": 1220
+  },
+  {
+    "casting": 274454961704112,
+    "unit": 154349704203862,
+    "ports": 5,
+    "elbow": "offset",
+    "inclination_deg": -90,
+    "steps": 1285
+  },
+  {
+    "casting": 108912080286178,
+    "unit": 45057297393070,
+    "ports": 4,
+    "elbow": "helix",
+    "inclination_deg": 90,
+    "steps": 1220
+  },
+  {
+    "casting": 71823760071207,
+    "unit": 102541550561068,
+    "ports": 5,
+    "elbow": "sweep",
+    "inclination_deg": -45,
+    "steps": 1285
+  }
+]

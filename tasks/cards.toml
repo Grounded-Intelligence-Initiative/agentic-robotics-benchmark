@@ -317,6 +317,12 @@ summary = "Specify eight upgraded replicas of an inspection quadruped that has l
 platforms = ["quadruped"]
 stages = ["requirements"]
 
+[continuum_arm_conduit_inspection]
+title = "Inspect conduit ports with a soft arm"
+summary = "Calibrate a soft arm's borescope, inspect recessed ports using range, reflectance and thermal scans, and steer the shaft past weld slag as a pneumatic chamber leaks."
+platforms = ["soft"]
+stages = ["behavior"]
+
 [tensegrity_cad_design_from_photos]
 title = "Model a tensegrity robot's strut in CAD"
 summary = "Rebuild the lost CAD of one strut of a small three-strut tensegrity rolling robot in FreeCAD from photos of its teardown and the documents of its purchased parts."

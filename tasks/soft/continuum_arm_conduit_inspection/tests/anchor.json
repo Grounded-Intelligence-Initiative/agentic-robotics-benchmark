@@ -1,0 +1,8 @@
+{
+  "metric": "inspection_return",
+  "direction": "higher",
+  "anchor": 0.0,
+  "value": 1.0,
+  "full_at": 1.0,
+  "source": "Reference controller measured through verify.py over stdio: 20 safe cap visits and returns, 90 of 90 ports recorded, 7 of 7 load responses. Mean deployment score 1.0000; stationary arm 0.0000."
+}
