@@ -1,0 +1,209 @@
+{
+  "task": "scout_assisted_home_vacuum",
+  "edition": "two-slip dispatch",
+  "scope": "Public author-side diagnostics only. Seeds below are development fixtures, not ALE hidden episodes.",
+  "map_assisted_feasibility": {
+    "controller": "geometry and pose for navigation; onboard RGB for ink; standard actions",
+    "runs": [
+      {
+        "seed": 5202,
+        "rooms": 16,
+        "area": 763.7,
+        "doors": 19,
+        "ticks": 479,
+        "success": true,
+        "verified_photos": 2
+      },
+      {
+        "seed": 51033,
+        "rooms": 16,
+        "area": 856.2,
+        "doors": 16,
+        "ticks": 206,
+        "success": true,
+        "verified_photos": 2
+      },
+      {
+        "seed": 5201,
+        "rooms": 12,
+        "area": 600.8,
+        "doors": 13,
+        "ticks": 293,
+        "success": true,
+        "verified_photos": 2
+      },
+      {
+        "seed": 617,
+        "rooms": 16,
+        "area": 798.1,
+        "doors": 17,
+        "ticks": 324,
+        "success": true,
+        "verified_photos": 2
+      },
+      {
+        "seed": 804,
+        "rooms": 16,
+        "area": 782.9,
+        "doors": 19,
+        "ticks": 310,
+        "success": true,
+        "verified_photos": 2
+      },
+      {
+        "seed": 2110,
+        "rooms": 9,
+        "area": 454.3,
+        "doors": 11,
+        "ticks": 270,
+        "success": true,
+        "verified_photos": 2
+      },
+      {
+        "seed": 5203,
+        "rooms": 12,
+        "area": 610.2,
+        "doors": 13,
+        "ticks": 360,
+        "success": true,
+        "verified_photos": 2
+      },
+      {
+        "seed": 51031,
+        "rooms": 12,
+        "area": 646.5,
+        "doors": 15,
+        "ticks": 279,
+        "success": true,
+        "verified_photos": 2
+      },
+      {
+        "seed": 51032,
+        "rooms": 12,
+        "area": 634,
+        "doors": 14,
+        "ticks": 269,
+        "success": true,
+        "verified_photos": 2
+      },
+      {
+        "seed": 51034,
+        "rooms": 12,
+        "area": 619,
+        "doors": 12,
+        "ticks": 368,
+        "success": true,
+        "verified_photos": 2
+      },
+      {
+        "seed": 51035,
+        "rooms": 12,
+        "area": 584.1,
+        "doors": 14,
+        "ticks": 293,
+        "success": true,
+        "verified_photos": 2
+      },
+      {
+        "seed": 51036,
+        "rooms": 9,
+        "area": 456.2,
+        "doors": 9,
+        "ticks": 316,
+        "success": true,
+        "verified_photos": 2
+      }
+    ]
+  },
+  "counterfactuals": {
+    "public_home": 617,
+    "columns": "work-order key 0, 1, 2, 3; same geometry and initial frames",
+    "runs": [
+      {
+        "key": 0,
+        "full_success": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "no_photos": false,
+        "swapped_photos": false
+      },
+      {
+        "key": 1,
+        "full_success": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "no_photos": false,
+        "swapped_photos": false
+      },
+      {
+        "key": 2,
+        "full_success": [
+          false,
+          false,
+          true,
+          false
+        ],
+        "no_photos": false,
+        "swapped_photos": false
+      },
+      {
+        "key": 3,
+        "full_success": [
+          false,
+          false,
+          false,
+          true
+        ],
+        "no_photos": false,
+        "swapped_photos": false
+      }
+    ]
+  },
+  "unprivileged_service_bay": {
+    "input": "public commissioning fixture, native cameras and odometry only",
+    "runs": [
+      {
+        "seed": 617,
+        "staged": true,
+        "clean_fraction": 0.2,
+        "success": false
+      },
+      {
+        "seed": 804,
+        "staged": true,
+        "clean_fraction": 0.2,
+        "success": false
+      },
+      {
+        "seed": 2110,
+        "staged": true,
+        "clean_fraction": 0.2,
+        "success": false
+      },
+      {
+        "seed": 5201,
+        "staged": true,
+        "clean_fraction": 0.2,
+        "success": false
+      },
+      {
+        "seed": 5202,
+        "staged": true,
+        "clean_fraction": 0.2,
+        "success": false
+      },
+      {
+        "seed": 5203,
+        "staged": true,
+        "clean_fraction": 0.2,
+        "success": false
+      }
+    ]
+  }
+}
