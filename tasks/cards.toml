@@ -17,6 +17,12 @@ summary = "A Franka Panda must open four wooden puzzle boxes whose lids are held
 platforms = ["arm"]
 stages = ["behavior"]
 
+[arm_motion_guardrail]
+title = "Guard an LLM-planned arm from a wrist camera"
+summary = "A safety layer between an unchecked task planner and a UR5e must let the pick-and-place job through while a person reaches into the cell, judged on depth images alone."
+platforms = ["arm"]
+stages = ["control"]
+
 [bimanual_cad_design_from_photos]
 title = "Model a dual-arm unit in CAD"
 summary = "Rebuild the lost CAD of a student-modified dual-arm unit, a column carrying two seven-joint arms, in FreeCAD from a photo set."

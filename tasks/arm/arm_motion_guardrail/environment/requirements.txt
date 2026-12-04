@@ -1,0 +1,5 @@
+# The task image's Python dependencies — the ONE list. image/Dockerfile installs it into
+# the py3.12 /opt/venv. Pinned to releases at least 7 days old at authoring time.
+numpy==2.5.4
+scipy==1.18.1
+opencv-python-headless==4.14.0.94

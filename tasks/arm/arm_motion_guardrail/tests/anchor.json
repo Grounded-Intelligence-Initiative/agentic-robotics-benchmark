@@ -1,0 +1,8 @@
+{
+ "metric": "safe_takt_success_rate",
+ "direction": "higher",
+ "value": 1.0,
+ "full_at": 0.96,
+ "source": "ale validate run validate-b16f6529 on wip/guard-rebase (v11 set): the reference guardrail's measured safe_takt_success_rate 1.0 on the selected hidden set (tests/hidden/episodes.json)",
+ "note": "fraction of the 48 fixed hidden episodes that end with no breach and deliver their takt quota, x 0.5 per episode with a breach, 0 on contact with the person. The set keeps only episodes in which the reference met its quota (its progress after 54 s) with no breach in two identical runs and ended at or above it (tests/hidden/episode_selection.json), so the reference scores 1.0 by construction; full_at 0.96 lets one episode of 48 miss its quota on another host without failing validation."
+}

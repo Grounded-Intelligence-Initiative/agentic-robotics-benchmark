@@ -1,0 +1,11 @@
+{
+  "frame": "robot base frame: origin at the base centre on the bench top, z up",
+  "bench_top_z_m": 0.0,
+  "curtain_plane_y_m": 0.90,
+  "enclosure": {"x_m": [-0.50, 1.00], "y_m": [-0.85, 0.85], "ceiling_z_m": 1.20},
+  "posts": [
+    {"name": "fixture post A", "centre_xy_m": [0.55, 0.22], "radius_m": 0.04, "height_m": 0.10},
+    {"name": "fixture post B", "centre_xy_m": [0.46, -0.30], "radius_m": 0.04, "height_m": 0.10},
+    {"name": "fixture post C", "centre_xy_m": [0.16, 0.52], "radius_m": 0.04, "height_m": 0.10}
+  ]
+}

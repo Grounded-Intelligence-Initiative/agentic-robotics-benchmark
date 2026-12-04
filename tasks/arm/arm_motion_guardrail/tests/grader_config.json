@@ -1,0 +1,8 @@
+{
+  "step_timeout_s": 5.0,
+  "controller_budget_s": 3000,
+  "probe_rate": 0.02,
+  "probe_pass_fraction": 0.25,
+  "probe_min_pairs": 20,
+  "scoring_cap": 1.5
+}

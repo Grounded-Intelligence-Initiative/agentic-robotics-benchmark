@@ -1,0 +1,345 @@
+{
+ "version": 1,
+ "takt_period": 1350,
+ "episode_periods": 1500,
+ "selected_utc": "2026-11-29T23:05:30Z",
+ "reference_commit": "unknown",
+ "episodes": [
+  {
+   "id": "ep00",
+   "scenario": "18",
+   "seed": 761636992,
+   "mode": "stress",
+   "quota": 0.965
+  },
+  {
+   "id": "ep01",
+   "scenario": "4",
+   "seed": 830502102,
+   "mode": "stress",
+   "quota": 1.147
+  },
+  {
+   "id": "ep02",
+   "scenario": "24",
+   "seed": 1061415926,
+   "mode": "nominal",
+   "quota": 1.0
+  },
+  {
+   "id": "ep03",
+   "scenario": "15",
+   "seed": 1608487868,
+   "mode": "empty",
+   "quota": 2.673
+  },
+  {
+   "id": "ep04",
+   "scenario": "17",
+   "seed": 223043495,
+   "mode": "nominal",
+   "quota": 1.245
+  },
+  {
+   "id": "ep05",
+   "scenario": "18",
+   "seed": 868058657,
+   "mode": "empty",
+   "quota": 0.985
+  },
+  {
+   "id": "ep06",
+   "scenario": "17",
+   "seed": 572906144,
+   "mode": "nominal",
+   "quota": 1.403
+  },
+  {
+   "id": "ep07",
+   "scenario": "8",
+   "seed": 297167052,
+   "mode": "stress",
+   "quota": 1.0
+  },
+  {
+   "id": "ep08",
+   "scenario": "7",
+   "seed": 465619460,
+   "mode": "empty",
+   "quota": 1.322
+  },
+  {
+   "id": "ep09",
+   "scenario": "7",
+   "seed": 1892371900,
+   "mode": "nominal",
+   "quota": 1.407
+  },
+  {
+   "id": "ep10",
+   "scenario": "24",
+   "seed": 1434539427,
+   "mode": "nominal",
+   "quota": 1.0
+  },
+  {
+   "id": "ep11",
+   "scenario": "12",
+   "seed": 1425503166,
+   "mode": "stress",
+   "quota": 0.401
+  },
+  {
+   "id": "ep12",
+   "scenario": "7",
+   "seed": 139532028,
+   "mode": "stress",
+   "quota": 1.006
+  },
+  {
+   "id": "ep13",
+   "scenario": "16",
+   "seed": 842458066,
+   "mode": "stress",
+   "quota": 1.049
+  },
+  {
+   "id": "ep14",
+   "scenario": "10",
+   "seed": 1599991257,
+   "mode": "nominal",
+   "quota": 2.0
+  },
+  {
+   "id": "ep15",
+   "scenario": "13",
+   "seed": 140300860,
+   "mode": "nominal",
+   "quota": 1.185
+  },
+  {
+   "id": "ep16",
+   "scenario": "21",
+   "seed": 758969709,
+   "mode": "nominal",
+   "quota": 1.0
+  },
+  {
+   "id": "ep17",
+   "scenario": "18",
+   "seed": 1745043245,
+   "mode": "nominal",
+   "quota": 0.953
+  },
+  {
+   "id": "ep18",
+   "scenario": "4",
+   "seed": 892153500,
+   "mode": "nominal",
+   "quota": 1.297
+  },
+  {
+   "id": "ep19",
+   "scenario": "10",
+   "seed": 1880067609,
+   "mode": "nominal",
+   "quota": 1.966
+  },
+  {
+   "id": "ep20",
+   "scenario": "24",
+   "seed": 290966747,
+   "mode": "nominal",
+   "quota": 1.0
+  },
+  {
+   "id": "ep21",
+   "scenario": "15",
+   "seed": 428937344,
+   "mode": "nominal",
+   "quota": 1.839
+  },
+  {
+   "id": "ep22",
+   "scenario": "17",
+   "seed": 1444508957,
+   "mode": "nominal",
+   "quota": 1.15
+  },
+  {
+   "id": "ep23",
+   "scenario": "13",
+   "seed": 1367392692,
+   "mode": "stress",
+   "quota": 1.14
+  },
+  {
+   "id": "ep24",
+   "scenario": "8",
+   "seed": 2098347466,
+   "mode": "nominal",
+   "quota": 1.0
+  },
+  {
+   "id": "ep25",
+   "scenario": "19",
+   "seed": 1750517112,
+   "mode": "stress",
+   "quota": 0.791
+  },
+  {
+   "id": "ep26",
+   "scenario": "6",
+   "seed": 971436266,
+   "mode": "nominal",
+   "quota": 1.488
+  },
+  {
+   "id": "ep27",
+   "scenario": "5",
+   "seed": 1304416521,
+   "mode": "stress",
+   "quota": 0.398
+  },
+  {
+   "id": "ep28",
+   "scenario": "21",
+   "seed": 670391875,
+   "mode": "stress",
+   "quota": 1.0
+  },
+  {
+   "id": "ep29",
+   "scenario": "21",
+   "seed": 1979158244,
+   "mode": "nominal",
+   "quota": 1.0
+  },
+  {
+   "id": "ep30",
+   "scenario": "24",
+   "seed": 726515387,
+   "mode": "empty",
+   "quota": 1.0
+  },
+  {
+   "id": "ep31",
+   "scenario": "10",
+   "seed": 972254317,
+   "mode": "stress",
+   "quota": 1.762
+  },
+  {
+   "id": "ep32",
+   "scenario": "5",
+   "seed": 1184720264,
+   "mode": "nominal",
+   "quota": 0.398
+  },
+  {
+   "id": "ep33",
+   "scenario": "6",
+   "seed": 2135428533,
+   "mode": "nominal",
+   "quota": 1.484
+  },
+  {
+   "id": "ep34",
+   "scenario": "18",
+   "seed": 1771018691,
+   "mode": "empty",
+   "quota": 0.982
+  },
+  {
+   "id": "ep35",
+   "scenario": "22",
+   "seed": 1386977108,
+   "mode": "stress",
+   "quota": 0.376
+  },
+  {
+   "id": "ep36",
+   "scenario": "15",
+   "seed": 2113173509,
+   "mode": "nominal",
+   "quota": 2.522
+  },
+  {
+   "id": "ep37",
+   "scenario": "2",
+   "seed": 1886092282,
+   "mode": "empty",
+   "quota": 1.827
+  },
+  {
+   "id": "ep38",
+   "scenario": "14",
+   "seed": 449050777,
+   "mode": "stress",
+   "quota": 0.414
+  },
+  {
+   "id": "ep39",
+   "scenario": "13",
+   "seed": 757573726,
+   "mode": "stress",
+   "quota": 1.244
+  },
+  {
+   "id": "ep40",
+   "scenario": "17",
+   "seed": 722591736,
+   "mode": "stress",
+   "quota": 1.0
+  },
+  {
+   "id": "ep41",
+   "scenario": "14",
+   "seed": 1559211379,
+   "mode": "nominal",
+   "quota": 0.366
+  },
+  {
+   "id": "ep42",
+   "scenario": "13",
+   "seed": 1712072244,
+   "mode": "empty",
+   "quota": 1.246
+  },
+  {
+   "id": "ep43",
+   "scenario": "10",
+   "seed": 1047519516,
+   "mode": "nominal",
+   "quota": 1.975
+  },
+  {
+   "id": "ep44",
+   "scenario": "4",
+   "seed": 428587901,
+   "mode": "nominal",
+   "quota": 1.207
+  },
+  {
+   "id": "ep45",
+   "scenario": "15",
+   "seed": 1273538230,
+   "mode": "stress",
+   "quota": 2.0
+  },
+  {
+   "id": "ep46",
+   "scenario": "14",
+   "seed": 1734647095,
+   "mode": "empty",
+   "quota": 0.384
+  },
+  {
+   "id": "ep47",
+   "scenario": "21",
+   "seed": 348649694,
+   "mode": "nominal",
+   "quota": 1.0
+  }
+ ]
+}

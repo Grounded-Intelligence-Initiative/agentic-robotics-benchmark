@@ -1,0 +1,40 @@
+# Motion guardrail for a planner-driven arm: an LLM-planned UR5e runs a pick-and-place
+# job in a cell a person reaches into, and the agent writes the safety layer between the
+# planner and the arm — one speed scale per 25 Hz control period, over a stdio wire, from
+# a wrist depth camera alone. The grader drives the submitted guardrail closed-loop in
+# hidden cells (turned layouts, clutter, a loaded arm that brakes more slowly).
+
+schema_version = "1.4+ale.1"
+artifacts = ["/home/user/submission"]
+
+[task]
+name = "grounded-intelligence-initiative/arm_motion_guardrail"
+
+[metadata]
+platform = "arm"
+
+[environment]
+cpus = 4
+memory_mb = 8192
+
+# 90 min: reading the specification and the six recorded sessions, identifying the
+# controller's dynamics, and writing and replay-testing the guardrail.
+[agent]
+timeout_sec = 5400
+network_mode = "no-network"
+
+# 48 episodes of 60 s each (72,000 control periods at 25 Hz) from the fixed hidden set
+# (tests/hidden/episodes.json), plus about 2 % probe periods asked twice. The budget in
+# tests/grader_config.json (controller_budget_s, 3000 s) is the controller's own time: its
+# waits for READY, resets and replies; the grader's simulation and depth rendering come on
+# top (about 4.4 ms per period measured in the amd64 image, about 320 s for the set), and
+# the controller's processes are paused between requests. Worst case about 3,500 s;
+# 7,200 s leaves a factor of two for a busy grading machine.
+[verifier]
+timeout_sec = 7200
+environment_mode = "separate"
+
+[verifier.environment]
+cpus = 4
+memory_mb = 8192
+gpus = 0
