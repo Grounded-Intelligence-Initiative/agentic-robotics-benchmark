@@ -1,0 +1,111 @@
+{
+  "task": {
+    "content_digest": "sha256:a2fcbb6171466c647112c235e07e8bb12ed85d29b26e7c8d3eed2ab5b52834cd",
+    "name": "grounded-intelligence-initiative/yam_multi_object_precision_tossing",
+    "non_verifier_digest": "sha256:036ce0ccd5ca649e7b562f9daf5e55b0f949edee611b4a49291bcc671b037625",
+    "source": {
+      "dirty": false,
+      "kind": "local",
+      "path": "/home/realhand01/ALE-Robotics-Contribution/yam-controller/evaluation-v3/tasks/arm/yam_multi_object_precision_tossing"
+    },
+    "spec_hash": "sha256:89407bdabc404fefe4260fadaa3352c7d1314a4b48776667ee5efbf6a6ca4070",
+    "variables": [
+      {
+        "name": "YAM_EVALUATION_PROFILE",
+        "source": "env_file",
+        "table": "verifier"
+      }
+    ]
+  },
+  "image": {
+    "base_materials": [
+      "77280f2f771df71f90786c314fe1bbc1e023feac652969bbf139c280babf2eb7",
+      "f891988f27075f9b19b10c1630956513554f3b5de290ae99ee4a69db59262c63",
+      "pkg:docker/ghcr.io/agentslastexam/container-ubuntu22-base@0.1.1?platform=linux%2Famd64",
+      "pkg:docker/ghcr.io/astral-sh/uv@0.11?platform=linux%2Famd64"
+    ],
+    "declaration": {
+      "build_timeout_sec": 3600.0,
+      "kind": "container",
+      "user": "user"
+    },
+    "image_source_identity": "sha256:64665752106e6d539db83b033450490352357c5577818a598245be51340f3dc3",
+    "input_identity": "sha256:918d3998f6be423523efcc6d0a160490fd0a16409e9c94a5e10bcb0c7e409b14",
+    "observed_identity": "sha256:cd5cb43eedeb5205ca3497aecabf3bc9a07668a752e7935b2cde1e8fb9fc9897",
+    "observed_ref": "sha256:cd5cb43eedeb5205ca3497aecabf3bc9a07668a752e7935b2cde1e8fb9fc9897",
+    "prepared_identity": "sha256:cd5cb43eedeb5205ca3497aecabf3bc9a07668a752e7935b2cde1e8fb9fc9897",
+    "provider": "docker",
+    "runtime_ref": "sha256:cd5cb43eedeb5205ca3497aecabf3bc9a07668a752e7935b2cde1e8fb9fc9897",
+    "source": "local"
+  },
+  "framework": {
+    "commit": "bfb75050aca2c54b45c5ab23bae6028a834a468a",
+    "schema_version": 2,
+    "version": "0.1.1"
+  },
+  "resources": {
+    "effective": {
+      "cpus": 2,
+      "desktop_resolution": {
+        "height": 768,
+        "width": 1024
+      },
+      "memory_mb": 4096,
+      "network_mode": "block",
+      "provider": "docker",
+      "sudo": false
+    },
+    "requested": {
+      "cpus": 2,
+      "gpu_types": [],
+      "gpus": 0,
+      "memory_mb": 4096,
+      "sudo": false
+    }
+  },
+  "timeouts": {},
+  "verification": {
+    "image": {
+      "base_materials": [
+        "77280f2f771df71f90786c314fe1bbc1e023feac652969bbf139c280babf2eb7",
+        "f891988f27075f9b19b10c1630956513554f3b5de290ae99ee4a69db59262c63",
+        "pkg:docker/ghcr.io/agentslastexam/container-ubuntu22-base@0.1.1?platform=linux%2Famd64",
+        "pkg:docker/ghcr.io/astral-sh/uv@0.11?platform=linux%2Famd64"
+      ],
+      "declaration": {
+        "build_timeout_sec": 3600.0,
+        "kind": "container",
+        "user": "user"
+      },
+      "image_source_identity": "sha256:64665752106e6d539db83b033450490352357c5577818a598245be51340f3dc3",
+      "input_identity": "sha256:918d3998f6be423523efcc6d0a160490fd0a16409e9c94a5e10bcb0c7e409b14",
+      "observed_identity": "sha256:cd5cb43eedeb5205ca3497aecabf3bc9a07668a752e7935b2cde1e8fb9fc9897",
+      "observed_ref": "sha256:cd5cb43eedeb5205ca3497aecabf3bc9a07668a752e7935b2cde1e8fb9fc9897",
+      "prepared_identity": "sha256:cd5cb43eedeb5205ca3497aecabf3bc9a07668a752e7935b2cde1e8fb9fc9897",
+      "provider": "docker",
+      "runtime_ref": "sha256:cd5cb43eedeb5205ca3497aecabf3bc9a07668a752e7935b2cde1e8fb9fc9897",
+      "source": "local"
+    },
+    "mode": "separate",
+    "resources": {
+      "effective": {
+        "cpus": 2,
+        "desktop_resolution": {
+          "height": 768,
+          "width": 1024
+        },
+        "memory_mb": 4096,
+        "network_mode": "open",
+        "provider": "docker",
+        "sudo": false
+      },
+      "requested": {
+        "cpus": 2,
+        "gpu_types": [],
+        "gpus": 0,
+        "memory_mb": 4096,
+        "sudo": false
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+auth  harness=oracle provider=none requested=auto effective=api-key source=default model=claude-sonnet-5 profile=none
+completed  grounded-intelligence-initiative.yam_multi_object_precision_tossing-74a15ed7  (210.6s)
+  rewards: {'reward': 0.0}
+  run dir: /home/realhand01/ALE-Robotics-Contribution/yam-controller/runs/yam-anchor-closeout-5ae02322/grounded-intelligence-initiative.yam_multi_object_precision_tossing-74a15ed7
+completed  grounded-intelligence-initiative.yam_multi_object_precision_tossing-efbb5e52  (245.9s)
+  rewards: {'reward': 0.0}
+  run dir: /home/realhand01/ALE-Robotics-Contribution/yam-controller/runs/yam-anchor-closeout-5ae02322/grounded-intelligence-initiative.yam_multi_object_precision_tossing-efbb5e52
+completed  grounded-intelligence-initiative.yam_multi_object_precision_tossing-feb31228  (226.3s)
+  rewards: {'reward': 0.0}
+  run dir: /home/realhand01/ALE-Robotics-Contribution/yam-controller/runs/yam-anchor-closeout-5ae02322/grounded-intelligence-initiative.yam_multi_object_precision_tossing-feb31228
+completed  grounded-intelligence-initiative.yam_multi_object_precision_tossing-df3138dd  (195.0s)
+  rewards: {'reward': 0.0}
+  run dir: /home/realhand01/ALE-Robotics-Contribution/yam-controller/runs/yam-anchor-closeout-5ae02322/grounded-intelligence-initiative.yam_multi_object_precision_tossing-df3138dd
+run yam-anchor-closeout-5ae02322: 4/4 completed

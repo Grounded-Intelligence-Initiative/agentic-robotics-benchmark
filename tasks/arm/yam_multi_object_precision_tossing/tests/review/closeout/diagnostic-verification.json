@@ -1,0 +1,18 @@
+{
+  "reward": 0.0,
+  "metrics": {
+    "diagnostic_only": 1.0,
+    "diagnostic_completion_fraction": 1.0,
+    "left": 6.0,
+    "right": 7.0,
+    "left_total": 6.0,
+    "right_total": 7.0,
+    "episodes": 1.0,
+    "episodes_aborted": 0.0,
+    "single_set_diagnostic": 1.0,
+    "action_limit": 14.0,
+    "privileged_reference": 1.0,
+    "reward_exact": 0.0
+  },
+  "diagnostic": "[{\"left\": 6, \"right\": 7, \"actions\": 14}]"
+}

@@ -1,0 +1,97 @@
+{
+  "ordinary": {
+    "episode": "grounded-intelligence-initiative.yam_multi_object_precision_tossing-b2a3eff3",
+    "reportable": true,
+    "verification": {
+      "reward": 0.14,
+      "metrics": {
+        "ratio": 0.13043478260869565,
+        "anchor_recorded": 1.0,
+        "completion_fraction": 0.08653846153846154,
+        "left": 7.0,
+        "right": 2.0,
+        "left_total": 48.0,
+        "right_total": 56.0,
+        "episodes": 8.0,
+        "episodes_aborted": 0.0,
+        "probes_total": 8.0,
+        "probes_passed": 8.0,
+        "match_lock_ok": 1.0,
+        "single_set_diagnostic": 0.0,
+        "action_limit": 20.0,
+        "privileged_reference": 0.0,
+        "diagnostic_only": 0.0,
+        "reward_exact": 0.14062499999999997
+      },
+      "diagnostic": "[{\"left\": 2, \"right\": 0, \"actions\": 11}, {\"left\": 1, \"right\": 0, \"actions\": 8}, {\"left\": 0, \"right\": 0, \"actions\": 5}, {\"left\": 0, \"right\": 1, \"actions\": 2}, {\"left\": 0, \"right\": 0, \"actions\": 2}, {\"left\": 1, \"right\": 1, \"actions\": 5}, {\"left\": 2, \"right\": 0, \"actions\": 11}, {\"left\": 1, \"right\": 0, \"actions\": 8}]"
+    },
+    "frozen_artifact_hashes_match": true,
+    "stderr_retained_in_execution_trace": true
+  },
+  "diagnostic": {
+    "episode": "grounded-intelligence-initiative.yam_multi_object_precision_tossing-92fd5040",
+    "reportable": true,
+    "verification": {
+      "reward": 0.0,
+      "metrics": {
+        "diagnostic_only": 1.0,
+        "diagnostic_completion_fraction": 1.0,
+        "left": 6.0,
+        "right": 7.0,
+        "left_total": 6.0,
+        "right_total": 7.0,
+        "episodes": 1.0,
+        "episodes_aborted": 0.0,
+        "single_set_diagnostic": 1.0,
+        "action_limit": 14.0,
+        "privileged_reference": 1.0,
+        "reward_exact": 0.0
+      },
+      "diagnostic": "[{\"left\": 6, \"right\": 7, \"actions\": 14}]"
+    }
+  },
+  "reference": {
+    "episode": "grounded-intelligence-initiative.yam_multi_object_precision_tossing-oracle-3942a183",
+    "reportable": true,
+    "verification": {
+      "reward": 1.0,
+      "metrics": {
+        "ratio": 0.9420289855072465,
+        "anchor_recorded": 1.0,
+        "completion_fraction": 0.625,
+        "left": 42.0,
+        "right": 23.0,
+        "left_total": 48.0,
+        "right_total": 56.0,
+        "episodes": 8.0,
+        "episodes_aborted": 0.0,
+        "probes_total": 8.0,
+        "probes_passed": 8.0,
+        "match_lock_ok": 1.0,
+        "single_set_diagnostic": 0.0,
+        "action_limit": 20.0,
+        "privileged_reference": 1.0,
+        "diagnostic_only": 0.0,
+        "reward_exact": 1.0
+      },
+      "diagnostic": "[{\"left\": 6, \"right\": 3, \"actions\": 14}, {\"left\": 5, \"right\": 5, \"actions\": 14}, {\"left\": 5, \"right\": 2, \"actions\": 13}, {\"left\": 5, \"right\": 3, \"actions\": 13}, {\"left\": 5, \"right\": 2, \"actions\": 13}, {\"left\": 5, \"right\": 2, \"actions\": 13}, {\"left\": 5, \"right\": 3, \"actions\": 13}, {\"left\": 6, \"right\": 3, \"actions\": 13}]"
+    }
+  },
+  "untouched": {
+    "episode": "grounded-intelligence-initiative.yam_multi_object_precision_tossing-untouched-322c38a8",
+    "reportable": true,
+    "verification": {
+      "reward": 0.0,
+      "metrics": {
+        "ratio": 0.0,
+        "anchor_recorded": 1.0,
+        "single_set_diagnostic": 0.0,
+        "action_limit": 20.0,
+        "privileged_reference": 0.0,
+        "diagnostic_only": 0.0,
+        "reward_exact": 0.0
+      },
+      "diagnostic": "scoring 0: no submission at /home/user/submission/run.sh"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+...finish: insufficient budget for another complete three-action recipe
+..left identities: left_item0=blue, left_item1=blue, left_item2=blue, left_item3=blue, left_item4=blue, left_item5=blue
+hold: planning deadline; target retained
+...left identities: left_item0=blue, left_item1=unsupported, left_item2=blue, left_item3=blue, left_item4=blue, left_item5=blue
+skip left_item0 (blue): recipe 1: synthetic unreachable target
+skip left_item1 (unsupported): no learned recipe for observed color
+start left_item2 using baseline recipe left_item1
+start left_item3 using baseline recipe left_item1
+..
+----------------------------------------------------------------------
+Ran 10 tests in 0.398s
+
+OK

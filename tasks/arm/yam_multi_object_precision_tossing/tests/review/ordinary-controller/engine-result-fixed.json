@@ -1,0 +1,75 @@
+{
+  "episode_id": "grounded-intelligence-initiative.yam_multi_object_precision_tossing-a8f4f030",
+  "finished_at": "2026-12-01T20:48:38.837014Z",
+  "metrics": {},
+  "phases": [
+    {
+      "duration_ms": 3109,
+      "finished_at": "2026-12-01T20:46:28.285180Z",
+      "outcome": "succeeded",
+      "phase": "provision",
+      "started_at": "2026-12-01T20:46:25.175238Z"
+    },
+    {
+      "duration_ms": 1931,
+      "finished_at": "2026-12-01T20:46:30.216901Z",
+      "outcome": "succeeded",
+      "phase": "setup",
+      "started_at": "2026-12-01T20:46:28.285786Z"
+    },
+    {
+      "duration_ms": 18,
+      "finished_at": "2026-12-01T20:46:30.292503Z",
+      "outcome": "succeeded",
+      "phase": "agent",
+      "started_at": "2026-12-01T20:46:30.274281Z"
+    },
+    {
+      "duration_ms": 128409,
+      "finished_at": "2026-12-01T20:48:38.833015Z",
+      "outcome": "succeeded",
+      "phase": "verify",
+      "started_at": "2026-12-01T20:46:30.423920Z"
+    },
+    {
+      "duration_ms": 0,
+      "finished_at": "2026-12-01T20:48:38.834460Z",
+      "outcome": "succeeded",
+      "phase": "teardown",
+      "started_at": "2026-12-01T20:48:38.833813Z"
+    },
+    {
+      "duration_ms": 1,
+      "finished_at": "2026-12-01T20:48:38.837014Z",
+      "outcome": "succeeded",
+      "phase": "finalize",
+      "started_at": "2026-12-01T20:48:38.835076Z"
+    }
+  ],
+  "rewards": {
+    "reward": 0.16
+  },
+  "sandboxes": [
+    {
+      "gpu_devices": [],
+      "outcome": "destroyed",
+      "provider": "docker",
+      "requested": "destroy",
+      "roles": [
+        "solver"
+      ]
+    },
+    {
+      "gpu_devices": [],
+      "outcome": "destroyed",
+      "provider": "docker",
+      "requested": "destroy",
+      "roles": [
+        "verifier"
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "started_at": "2026-12-01T20:46:25.175181Z",
+  "status": "completed"
+}

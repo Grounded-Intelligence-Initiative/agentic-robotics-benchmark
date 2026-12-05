@@ -1,0 +1,15 @@
+{
+  "source_session": "package-controller03",
+  "recipe": "recipe-ordinary_controller_v3.json",
+  "baseline_observation_id": "97a09f91ce70",
+  "sha256": {
+    "README.md": "5c28615a61ff465695576617891041fc0e62b10c07f3da4f8ab97f53eb5b7610",
+    "baseline.json": "4b2358608a539f7d555a847c9dd3f218c05fee09e40e1ca4a8d02f5c291743a5",
+    "cases.json": "b1d0967bc9e3c541eb65ba6ab367f986d0c2cd5d80b132a6008d3d980940b252",
+    "controller.py": "8909915a96ad14c068a059c439d92cf761c12024cab5b00b89136d7ee00d0678",
+    "rgbd_client.py": "1471d001b140d2c67b7fc7ae2d67fa3c29731f6a2b25fa8f064401aecfc7ef88",
+    "robot_kinematics.json": "910b976f83983923271b58de7db0966925b2b83927461e15e570b9e286df38c8",
+    "run.sh": "94125a87cce05c7ab859542ed4a7786102df6d4c9273468a17c1d316b15152db",
+    "self_test.py": "7fe6b9b405fb525c6504c8df3b8d11b8c77c1cf9f001523fc3a7e9e13405e712"
+  }
+}

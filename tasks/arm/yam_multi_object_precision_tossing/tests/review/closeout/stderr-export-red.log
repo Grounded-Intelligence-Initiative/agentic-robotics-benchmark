@@ -1,0 +1,28 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_______ IsolationTests.test_stderr_is_bounded_private_and_does_not_block _______
+
+self = <test_isolation.IsolationTests testMethod=test_stderr_is_bounded_private_and_does_not_block>
+
+    def test_stderr_is_bounded_private_and_does_not_block(self):
+        from isolated_solver import IsolatedSolver, STDERR_LIMIT
+        with tempfile.TemporaryDirectory() as directory:
+            os.chmod(directory, 0o755)
+            folder = Path(directory)
+            (folder / 'run.sh').write_text("exec /opt/venv/bin/python3 protocol.py\n")
+            (folder / 'protocol.py').write_text(
+                "import os,json,sys\nos.write(2,b'x'*(2*" + str(STDERR_LIMIT) + "))\n"
+                "print('READY',flush=True)\nfor line in sys.stdin:\n msg=json.loads(line)\n"
+                " print(json.dumps({'action':{'finish':True}} if msg['type']=='act' else {'ok':True}),flush=True)\n"
+                " if msg['type']=='close':break\n")
+            captured = io.StringIO()
+            with contextlib.redirect_stderr(captured), IsolatedSolver(submission=directory, step_timeout=2) as solver:
+                solver.reset()
+                self.assertEqual(solver.act(0, {}), {'finish': True})
+>           self.assertIn('[controller-stderr]', captured.getvalue())
+E           AssertionError: '[controller-stderr]' not found in '[grader] agent account user cleared in 1.0 s: 0 process(es) killed, supervisord programs disabled: none\n[grader] secured root PATH dir /usr/local/bin (was uid=1000 gid=1000 mode=755)\n'
+
+tests/test_isolation.py:128: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_isolation.py::IsolationTests::test_stderr_is_bounded_private_and_does_not_block
+1 failed in 1.10s

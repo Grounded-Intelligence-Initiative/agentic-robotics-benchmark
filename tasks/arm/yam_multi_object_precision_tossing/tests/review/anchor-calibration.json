@@ -1,0 +1,173 @@
+{
+  "method": "Four independently sampled eight-layout oracle episodes, ordered by engine provision start time. Anchor is first completion_fraction; full_at is minimum observed ratio to that anchor. Protocol declared before scoring.",
+  "value": 0.6634615384615384,
+  "full_at": 0.9275362318840581,
+  "counts": [
+    69,
+    64,
+    75,
+    65
+  ],
+  "episodes": [
+    {
+      "episode": "grounded-intelligence-initiative.yam_multi_object_precision_tossing-74a15ed7",
+      "started_at": "2026-12-01T23:18:06.686675Z",
+      "verification": {
+        "reward": 0.0,
+        "metrics": {
+          "ratio": 0.0,
+          "anchor_recorded": 0.0,
+          "completion_fraction": 0.6634615384615384,
+          "left": 44.0,
+          "right": 25.0,
+          "left_total": 48.0,
+          "right_total": 56.0,
+          "episodes": 8.0,
+          "episodes_aborted": 0.0,
+          "probes_total": 8.0,
+          "probes_passed": 8.0,
+          "match_lock_ok": 1.0,
+          "single_set_diagnostic": 0.0,
+          "action_limit": 20.0,
+          "privileged_reference": 1.0,
+          "diagnostic_only": 0.0,
+          "reward_exact": 0.0
+        },
+        "diagnostic": "[{\"left\": 6, \"right\": 4, \"actions\": 13}, {\"left\": 4, \"right\": 4, \"actions\": 14}, {\"left\": 6, \"right\": 2, \"actions\": 13}, {\"left\": 5, \"right\": 4, \"actions\": 13}, {\"left\": 6, \"right\": 2, \"actions\": 13}, {\"left\": 6, \"right\": 2, \"actions\": 14}, {\"left\": 6, \"right\": 4, \"actions\": 13}, {\"left\": 5, \"right\": 3, \"actions\": 13}]"
+      },
+      "source": {
+        "commit": "5ae02322225410bfb44702ccb396b09675d64aac",
+        "dirty": false,
+        "kind": "git",
+        "path": "tasks/arm/yam_multi_object_precision_tossing",
+        "repo": "https://github.com/Grounded-Intelligence-Initiative/agentic-robotics-benchmark.git"
+      },
+      "framework": {
+        "commit": "bfb75050aca2c54b45c5ab23bae6028a834a468a",
+        "schema_version": 2,
+        "version": "0.1.1"
+      },
+      "image": "sha256:74dd472d1a1ed5e8ed4f19af1cc98ce4802c76ae4e716e6ae511635be01a45c8"
+    },
+    {
+      "episode": "grounded-intelligence-initiative.yam_multi_object_precision_tossing-efbb5e52",
+      "started_at": "2026-12-01T23:18:06.688990Z",
+      "verification": {
+        "reward": 0.0,
+        "metrics": {
+          "ratio": 0.0,
+          "anchor_recorded": 0.0,
+          "completion_fraction": 0.6153846153846154,
+          "left": 39.0,
+          "right": 25.0,
+          "left_total": 48.0,
+          "right_total": 56.0,
+          "episodes": 8.0,
+          "episodes_aborted": 0.0,
+          "probes_total": 8.0,
+          "probes_passed": 8.0,
+          "match_lock_ok": 1.0,
+          "single_set_diagnostic": 0.0,
+          "action_limit": 20.0,
+          "privileged_reference": 1.0,
+          "diagnostic_only": 0.0,
+          "reward_exact": 0.0
+        },
+        "diagnostic": "[{\"left\": 6, \"right\": 3, \"actions\": 13}, {\"left\": 6, \"right\": 2, \"actions\": 13}, {\"left\": 5, \"right\": 4, \"actions\": 13}, {\"left\": 5, \"right\": 3, \"actions\": 13}, {\"left\": 2, \"right\": 4, \"actions\": 14}, {\"left\": 5, \"right\": 4, \"actions\": 13}, {\"left\": 4, \"right\": 2, \"actions\": 13}, {\"left\": 6, \"right\": 3, \"actions\": 13}]"
+      },
+      "source": {
+        "commit": "5ae02322225410bfb44702ccb396b09675d64aac",
+        "dirty": false,
+        "kind": "git",
+        "path": "tasks/arm/yam_multi_object_precision_tossing",
+        "repo": "https://github.com/Grounded-Intelligence-Initiative/agentic-robotics-benchmark.git"
+      },
+      "framework": {
+        "commit": "bfb75050aca2c54b45c5ab23bae6028a834a468a",
+        "schema_version": 2,
+        "version": "0.1.1"
+      },
+      "image": "sha256:74dd472d1a1ed5e8ed4f19af1cc98ce4802c76ae4e716e6ae511635be01a45c8"
+    },
+    {
+      "episode": "grounded-intelligence-initiative.yam_multi_object_precision_tossing-feb31228",
+      "started_at": "2026-12-01T23:21:37.273684Z",
+      "verification": {
+        "reward": 0.0,
+        "metrics": {
+          "ratio": 0.0,
+          "anchor_recorded": 0.0,
+          "completion_fraction": 0.7211538461538461,
+          "left": 45.0,
+          "right": 30.0,
+          "left_total": 48.0,
+          "right_total": 56.0,
+          "episodes": 8.0,
+          "episodes_aborted": 0.0,
+          "probes_total": 8.0,
+          "probes_passed": 8.0,
+          "match_lock_ok": 1.0,
+          "single_set_diagnostic": 0.0,
+          "action_limit": 20.0,
+          "privileged_reference": 1.0,
+          "diagnostic_only": 0.0,
+          "reward_exact": 0.0
+        },
+        "diagnostic": "[{\"left\": 6, \"right\": 4, \"actions\": 13}, {\"left\": 6, \"right\": 4, \"actions\": 14}, {\"left\": 6, \"right\": 5, \"actions\": 13}, {\"left\": 6, \"right\": 2, \"actions\": 13}, {\"left\": 5, \"right\": 3, \"actions\": 13}, {\"left\": 6, \"right\": 4, \"actions\": 13}, {\"left\": 5, \"right\": 4, \"actions\": 13}, {\"left\": 5, \"right\": 4, \"actions\": 13}]"
+      },
+      "source": {
+        "commit": "5ae02322225410bfb44702ccb396b09675d64aac",
+        "dirty": false,
+        "kind": "git",
+        "path": "tasks/arm/yam_multi_object_precision_tossing",
+        "repo": "https://github.com/Grounded-Intelligence-Initiative/agentic-robotics-benchmark.git"
+      },
+      "framework": {
+        "commit": "bfb75050aca2c54b45c5ab23bae6028a834a468a",
+        "schema_version": 2,
+        "version": "0.1.1"
+      },
+      "image": "sha256:74dd472d1a1ed5e8ed4f19af1cc98ce4802c76ae4e716e6ae511635be01a45c8"
+    },
+    {
+      "episode": "grounded-intelligence-initiative.yam_multi_object_precision_tossing-df3138dd",
+      "started_at": "2026-12-01T23:22:12.608440Z",
+      "verification": {
+        "reward": 0.0,
+        "metrics": {
+          "ratio": 0.0,
+          "anchor_recorded": 0.0,
+          "completion_fraction": 0.625,
+          "left": 41.0,
+          "right": 24.0,
+          "left_total": 48.0,
+          "right_total": 56.0,
+          "episodes": 8.0,
+          "episodes_aborted": 0.0,
+          "probes_total": 8.0,
+          "probes_passed": 8.0,
+          "match_lock_ok": 1.0,
+          "single_set_diagnostic": 0.0,
+          "action_limit": 20.0,
+          "privileged_reference": 1.0,
+          "diagnostic_only": 0.0,
+          "reward_exact": 0.0
+        },
+        "diagnostic": "[{\"left\": 6, \"right\": 3, \"actions\": 13}, {\"left\": 4, \"right\": 2, \"actions\": 14}, {\"left\": 5, \"right\": 2, \"actions\": 14}, {\"left\": 4, \"right\": 2, \"actions\": 13}, {\"left\": 6, \"right\": 4, \"actions\": 13}, {\"left\": 5, \"right\": 5, \"actions\": 13}, {\"left\": 5, \"right\": 2, \"actions\": 13}, {\"left\": 6, \"right\": 4, \"actions\": 13}]"
+      },
+      "source": {
+        "commit": "5ae02322225410bfb44702ccb396b09675d64aac",
+        "dirty": false,
+        "kind": "git",
+        "path": "tasks/arm/yam_multi_object_precision_tossing",
+        "repo": "https://github.com/Grounded-Intelligence-Initiative/agentic-robotics-benchmark.git"
+      },
+      "framework": {
+        "commit": "bfb75050aca2c54b45c5ab23bae6028a834a468a",
+        "schema_version": 2,
+        "version": "0.1.1"
+      },
+      "image": "sha256:74dd472d1a1ed5e8ed4f19af1cc98ce4802c76ae4e716e6ae511635be01a45c8"
+    }
+  ]
+}

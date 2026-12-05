@@ -1,0 +1,65 @@
+........F............F....F                                              [100%]
+=================================== FAILURES ===================================
+___________ ReferenceTests.test_unknown_schema_selects_ordinary_path ___________
+
+self = <test_reference.ReferenceTests testMethod=test_unknown_schema_selects_ordinary_path>
+
+    def test_unknown_schema_selects_ordinary_path(self):
+        for version in ('ATIF-v1.7', 'ATIF-v2.0'):
+            self.trajectory.write_text(json.dumps({'schema_version': version, 'agent': {'name': 'oracle'}}))
+>           self.assertFalse(reference.is_reference_episode())
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_reference.py:40:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    def is_reference_episode():
+        """Accept only the engine's fixed-path, protected OracleHarness trajectory."""
+        supplied = os.environ.get('ALE_TRAJECTORY_PATH')
+        if not supplied:
+            return False
+        if supplied != str(TRAJECTORY_PATH):
+            raise RuntimeError('unexpected engine trajectory path')
+        try:
+            _root_directory(TRAJECTORY_PATH.parent)
+            fd = os.open(TRAJECTORY_PATH, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK)
+        except FileNotFoundError:
+            return False
+        except OSError as exc:
+            raise RuntimeError('unsafe engine trajectory') from exc
+        with os.fdopen(fd, 'r') as stream:
+            info = os.fstat(stream.fileno())
+            if not stat.S_ISREG(info.st_mode) or info.st_uid != 0 or info.st_mode & 0o022:
+                raise RuntimeError('unsafe engine trajectory ownership or mode')
+            try:
+                payload = json.load(stream)
+            except (ValueError, UnicodeError) as exc:
+                raise RuntimeError('malformed engine trajectory') from exc
+        if (not isinstance(payload, dict) or payload.get('schema_version') != 'ATIF-v1.8'
+                or not isinstance(payload.get('agent'), dict)
+                or not isinstance(payload['agent'].get('name'), str)):
+>           raise RuntimeError('unsupported engine trajectory provenance')
+E           RuntimeError: unsupported engine trajectory provenance
+
+tests/reference.py:57: RuntimeError
+_______________ test_public_diagnostic_never_emits_formal_credit _______________
+
+    def test_public_diagnostic_never_emits_formal_credit():
+>       from scoring import diagnostic_verdict
+E       ImportError: cannot import name 'diagnostic_verdict' from 'scoring' (/tmp/yam-task/tests/scoring.py)
+
+tests/test_scoring.py:72: ImportError
+_______ IsolationTests.test_stderr_is_bounded_private_and_does_not_block _______
+
+self = <test_isolation.IsolationTests testMethod=test_stderr_is_bounded_private_and_does_not_block>
+
+    def test_stderr_is_bounded_private_and_does_not_block(self):
+>       from isolated_solver import IsolatedSolver, STDERR_LIMIT
+E       ImportError: cannot import name 'STDERR_LIMIT' from 'isolated_solver' (/tmp/yam-task/tests/isolated_solver.py)
+
+tests/test_isolation.py:112: ImportError
+=========================== short test summary info ============================
+FAILED tests/test_reference.py::ReferenceTests::test_unknown_schema_selects_ordinary_path
+FAILED tests/test_scoring.py::test_public_diagnostic_never_emits_formal_credit
+FAILED tests/test_isolation.py::IsolationTests::test_stderr_is_bounded_private_and_does_not_block
+3 failed, 24 passed in 2.72s

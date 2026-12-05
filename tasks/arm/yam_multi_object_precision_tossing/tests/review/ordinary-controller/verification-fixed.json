@@ -1,0 +1,22 @@
+{
+  "reward": 0.16,
+  "metrics": {
+    "ratio": 0.15625,
+    "anchor_recorded": 1.0,
+    "completion_fraction": 0.09615384615384616,
+    "left": 7.0,
+    "right": 3.0,
+    "left_total": 48.0,
+    "right_total": 56.0,
+    "episodes": 8.0,
+    "episodes_aborted": 0.0,
+    "probes_total": 8.0,
+    "probes_passed": 8.0,
+    "match_lock_ok": 1.0,
+    "single_set_diagnostic": 0.0,
+    "action_limit": 20.0,
+    "privileged_reference": 0.0,
+    "reward_exact": 0.16129032258064518
+  },
+  "diagnostic": "[{\"left\": 2, \"right\": 1, \"actions\": 14}, {\"left\": 0, \"right\": 0, \"actions\": 11}, {\"left\": 1, \"right\": 0, \"actions\": 11}, {\"left\": 1, \"right\": 0, \"actions\": 5}, {\"left\": 1, \"right\": 1, \"actions\": 11}, {\"left\": 0, \"right\": 0, \"actions\": 17}, {\"left\": 2, \"right\": 1, \"actions\": 11}, {\"left\": 0, \"right\": 0, \"actions\": 8}]"
+}

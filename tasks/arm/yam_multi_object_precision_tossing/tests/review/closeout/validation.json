@@ -1,0 +1,40 @@
+{
+  "engine": {
+    "commit": "bfb75050aca2c54b45c5ab23bae6028a834a468a",
+    "version": "0.1.1"
+  },
+  "run_id": "validate-23b97fe0",
+  "schema_version": 1,
+  "tasks": [
+    {
+      "failures": [],
+      "name": "grounded-intelligence-initiative/yam_multi_object_precision_tossing",
+      "oracle": {
+        "episode_id": "grounded-intelligence-initiative.yam_multi_object_precision_tossing-oracle-3942a183",
+        "lock_digest": "sha256:04888b474f9f64825042168e961f203919e5796d0200ca52fe32d85bd4189be1",
+        "lock_path": "grounded-intelligence-initiative.yam_multi_object_precision_tossing-oracle-3942a183/lock.json",
+        "result_path": "grounded-intelligence-initiative.yam_multi_object_precision_tossing-oracle-3942a183/result.json",
+        "rewards": {
+          "reward": 1.0
+        },
+        "status": "completed"
+      },
+      "passed": true,
+      "reward_names": [
+        "reward"
+      ],
+      "spec_hash": "sha256:17e94836408b57793935ce0f9d8973f1659992923b6964aa10ade4ad22a974fe",
+      "untouched": {
+        "episode_id": "grounded-intelligence-initiative.yam_multi_object_precision_tossing-untouched-322c38a8",
+        "lock_digest": "sha256:7acf9ce364d3ad965685e40d397c4be3800fc11083390d1ebecb1f22dc95b0ac",
+        "lock_path": "grounded-intelligence-initiative.yam_multi_object_precision_tossing-untouched-322c38a8/lock.json",
+        "result_path": "grounded-intelligence-initiative.yam_multi_object_precision_tossing-untouched-322c38a8/result.json",
+        "rewards": {
+          "reward": 0.0
+        },
+        "status": "completed"
+      },
+      "warnings": []
+    }
+  ]
+}

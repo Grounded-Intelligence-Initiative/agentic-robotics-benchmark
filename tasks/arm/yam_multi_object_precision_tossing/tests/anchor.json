@@ -1,0 +1,8 @@
+{
+  "metric": "completion_fraction",
+  "direction": "higher",
+  "value": 0.6634615384615384,
+  "full_at": 0.9275362318840581,
+  "source": "Current-reference bootstrap at 5ae02322225410bfb44702ccb396b09675d64aac, pinned ALE bfb75050aca2c54b45c5ab23bae6028a834a468a: four independent eight-layout oracle episodes in yam-anchor-closeout-5ae02322 completed 69, 64, 75 and 65/104 in provision-start order, all with zero aborted layouts and 8/8 passing responsiveness probes. Predeclared rule: first completion_fraction sets value (69/104), minimum measured ratio sets full_at (64/69). Every bootstrap episode was unanchored; raw counts, source/image identities and timestamps are retained in tests/review/anchor-calibration.json. Ordinary-controller performance does not determine this scale.",
+  "reference_commit": "5ae02322225410bfb44702ccb396b09675d64aac"
+}

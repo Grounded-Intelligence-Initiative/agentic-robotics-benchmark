@@ -1,5 +1,201 @@
 # PROGRESS.md · progress log for ale-robotics
 
+## 2026-12-01 — all thirteen pieces have RGB-D AGP solvability evidence
+
+Completed the requested iterative, selected-layout per-piece study. Small disk
+slot-small09 trials 47 and 49 each use six actions and both independently replay
+successfully. The final branch measures the new target from RGB-D and transfers
+its own prior successful large-disk policy history. The checked-in fixture now
+contains one exact successful model-authored sequence for each of thirteen pieces.
+Nineteen recorded sequences across those pieces have independent audit results.
+A final run of the checked-in fixture passes all thirteen independently reset cases.
+All alternative failed branches and diagnostic trials are retained; redundant
+policy runs were stopped after verification. No physics or success thresholds
+changed for the disk successes. Each piece starts from a separate reset, so this
+is not a full thirteen-piece, twenty-action episode or a one-shot success rate.
+Formal run.sh packaging and held-out/generalization checks remain separate work.
+
+## 2026-12-01 — medium and large disks independently verified by AGP
+
+Twelve of thirteen pieces now have separate selected-layout success evidence.
+Medium disk slot-medium01 trial 118 uses eight actions; large disk slot-large02
+trial 17 uses six. Both frozen sequences replay successfully in fresh simulator
+instances. Added these exact model-authored actions to the audit fixture and
+recorded their public-only policy-history transfer. No physics, thresholds or
+reference actions changed. The small disk remains in active AGP development.
+These cases remain independent resets, not a complete thirteen-piece episode.
+
+## 2026-12-01 — all six left pieces verified by RGB-D AGP
+
+The selected-layout study now independently verifies ten of thirteen pieces:
+wood, all three rings, and all six left sorting pieces. Added yellow oval
+trials 36/41, orange oval trial 10, violet trials 70/72, and yellow round trial 5;
+each uses three actions and every reported successful sequence replays. The
+checked-in audit fixture now retains one case for each of the ten pieces.
+
+Remaining work is the three disk/slot tasks, with separate small/medium/large
+AGP continuations. Public-only failed checkpoints are shared with recorded
+provenance; fresh target geometry is measured in every new task. Per-piece
+successes are separate resets and do not establish a complete 20-action episode,
+first-attempt success rate, held-out generalization or formal run.sh deployment.
+
+## 2026-12-01 — six AGP RGB-D per-piece successes independently replayed
+
+Extended the selected-layout study to six pieces: wood (2 actions), small and
+medium rings (3 each), large ring (4), orange left item 0 and blue left item 1
+(3 each). Medium-ring trials 47/48 and blue trials 52/54/56 all replay; the
+fixture retains one representative successful sequence for each piece. These
+are independent reset trials, not one six-piece or thirteen-piece episode.
+
+Added a small audit replay script and frozen public-policy action fixture.
+The adapter now has read-only public-image crops and calibrated own-robot
+FK/Jacobian/twist queries. Twenty-one adapter tests, actual MCP smoke checks,
+and independent code review pass. Physics and scoring remain at the prior
+continuous-scoring correction. Remaining work: three disks and left items 2..5;
+no formal run.sh, response-deadline or held-out-layout claim yet.
+
+## 2026-12-01 — AGP RGB-D successes and continuous scoring correction
+
+Started the owner-authorized iterative AGP Next study on one representative
+layout per piece. Independent RGB-D-only policies verified wood in two actions
+and the small ring in three, with frozen-action replay. Wood first succeeded
+under the old evaluator; the small-ring replay exposed an action-boundary scoring
+defect. Other eleven pieces remain in progress. These are separate trials, not
+a thirteen-piece episode or a one-shot evaluation.
+
+Fixed persistent hold/release/flight/net/lateral history across actions and
+continued tracking previously selected items when the action target changes.
+Unselected items cannot gain incidental credit; regrasp invalidates old credit.
+Physical inputs, thresholds and reference parameters are unchanged. Identical
+full physics hashes accompany the scoring-boundary counterexample and real
+small-ring old/new replay.
+
+Validation: 91 full task tests plus six added support/order tests pass; independent
+review passes. ALE validate-6389b11b passes untouched0/oracle1, 68/104, no aborts,
+8/8 probes. Details: task tests/review/continuous-scoring.md and rgbd-solvability.md.
+Next: continue AGP medium/large rings, disk/slot family and six left items; keep
+training trials distinct, then assess ordinary submission packaging. No standalone
+RGB-D run.sh or full thirteen-piece ordinary rollout is claimed yet.
+
+## 2026-12-01 — recalibrated YAM large-ring reference release
+
+Following the implicit-integrator fix, advanced only the large-ring release
+parameter by 8 ms. A seed-17 timing scan identified the change; parameters were
+frozen before paired regression. Updated the authenticated reference manifest.
+Public seed 17 returns to 13/13 in 14 actions. A new full-layout regression failed
+at 12/13 before calibration and passes after it; final task suite: 73 passed.
+
+Paired seeds 0..31 improve from 268/416 to 275/416: seven layouts gain one and
+none regress. Excluding tuned seed 17, the other 31 improve 256/403 -> 262/403.
+Six 5/20 mm biased-observation rollouts also finish without numerical errors.
+ALE validate-f2736a82 passes: untouched 0, oracle 1, 65/104, zero aborted layouts,
+all eight probes passed. Physics and reward thresholds are unchanged. Linux root
+pytest, ALE/domain lint and independent review pass. Reference hashes match.
+
+Details: task tests/review/reference-calibration.md. Evidence and comparison video:
+current chat outputs/yam-reference-retune; remote yam-13-harder-experiments/reference-retune.
+Committed and synchronized to validation host, not pushed. Next: owner review and
+integration; ordinary RGB-D completability remains deferred.
+
+## 2026-12-01 — fixed shared YAM free-body rotational instability
+
+Changed the common scene builder from MuJoCo 3.3.7 implicitfast to implicit at
+2 ms. The diagnosed gyroscopic energy injection affects 12/13 task objects in
+a six-second contact-free spin test; all 13 now pass. All 13 high-spin floor-drop
+controls also remain finite and energy-bounded. Compiled object mass/inertia
+checks found no separate defect requiring parameter edits. Geometry, contact
+parameters, gains, reference motions and success criteria are unchanged.
+
+Added per-object energy regressions and the actual seed-2 four-action failure
+fixture. Before the fix: 13 failed, 1 passed; final task suite: 72 passed. The
+original stationary-receiver constant assertion was removed in favor of the
+new behavioral coverage; stationary/exported-state checks still pass. Regenerated
+the physics fingerprint; the controller fingerprint remains unchanged.
+
+Validation: 32 nominal seeds 0..31 score 268/416, plus 27 fixed-offset reference
+rollouts (5/10/20 mm per-axis standard deviation, seeds 17 and 0..7), all without
+numerical failure. Paired seeds 0..7: old 66/104, new 67/104. Public seed 17 changes
+from 13/13 to 12/13; old motion templates were not retuned. ALE validate-7724da79
+passes unchanged reward thresholds: untouched 0, oracle 1, 65/104 completions,
+zero numerical aborts, all eight probes pass. Anchor provenance now records this
+revalidation without changing value/full_at. Image build, ALE/domain lint,
+Linux repository pytest and independent code review pass. macOS repository pytest
+is unsuitable for its Linux process tests (100 failures, including missing /proc);
+the same complete suite passed on the Linux host. This is not a task-code failure.
+
+Evidence: current chat outputs/yam-physics-fix, also remote
+/home/realhand01/ALE-Robotics-Contribution/yam-13-harder-experiments/physics-fix.
+Details and limitations: task tests/review/physics-stability.md. Changes are
+committed locally and synchronized to the validation host, not pushed. Next:
+owner review/integration; ordinary RGB-D completability remains explicitly deferred.
+
+## 2026-11-30 — reproduced YAM ring energy divergence
+
+Follow-up to the scoped fixes below. Original MuJoCo 3.3.7 physics and reference
+assets were used for author-only diagnosis. Thirty-two layouts with independent
+5 mm-standard-deviation position/target offsets completed without a numerical
+failure. A second search sharing one offset between each piece's position and
+target stopped at its third layout: layout seed 2, noise seed 2, medium ring,
+`mjWARN_BADQACC at index 68; time 21.814`, peak speed 39.89265081711272 m/s.
+The PR does not specify whether these two offsets share a draw; this is our own
+reproducer, not the validator's exact small-ring/index-61/31.604 s case.
+
+Replaying the four saved actions reproduces the error, peak speed and full trace
+hash exactly: `cde693ceeacbe937df915f5a58a75fdc99fbb25efea866be5515a032d3e58ce2`.
+From its exact integration state at 16.880 s, holding the same robot actuator
+inputs, `implicitfast` reproduces the failure and `implicit` runs six more seconds
+without warnings (peak speed 6.212683703190972 m/s). The affected ring only contacts
+the floor after this branch. Energy grows already in free flight under
+`implicitfast`; floor contacts accompany translational speed increases. A separate
+contact-free, zero-gravity spin control corroborates rotational numerical energy
+growth. This matches the documented fast-spinning free-body limitation of 3.3.7.
+
+Production physics, task scoring and anchor remain unchanged. Evidence, snapshots,
+exact actions, scripts and comparison video are saved in the current Codex chat's
+`outputs/yam-ring-repro`; remote originals are under
+`/home/realhand01/ALE-Robotics-Contribution/yam-13-harder-experiments/ring-repro-shared`
+and `ring-snapshot-compare`. Next: use this deterministic case to evaluate an
+integrator/timestep remedy, then regress original grasp/toss outcomes, the numerical
+fingerprint and anchor. A stable `implicit` diagnostic alone is not a validated
+production fix. RGB-D completability remains deferred by the owner.
+
+## 2026-11-30 — YAM PR #223 numerical-failure handling and actuator contract
+
+Addressed the implementation portions of validator blockers 2 and 3 on top of
+`367bcfd85eb85facc46b6bcf6453af611abb33d4`. The owner explicitly deferred blocker 1
+(ordinary RGB-D path completability); no sensor-only controller or model evaluation
+was started in this change.
+
+- `NumericalPhysicsError` now aborts only its layout with 0/13, keeps that layout in
+  the denominator, and continues the remaining layouts without consuming a solver
+  restart. Numerical preflight and unrelated runtime errors still fail verification.
+- Private episode records retain the reason, phase, turn, seeds, attempted actions,
+  valid recorded frames and failed-world arrays. Invalid state is not passed to
+  `arena.result()`. Alternate-world initialization and observation failures are
+  covered, including cleanup and correct failed-world attribution.
+- The public kit now includes `robot_actuators.json`: the 2 ms timestep, reference
+  slew limits, PD gains, bias compensation, motor limits, gripper servo/coupling,
+  damping and armature. Instruction and kit documentation explain execution order.
+- Validation: original task baseline 46 passed; 11 new regressions failed before
+  implementation, then passed. Independent review caught an alternate-world
+  diagnostic mismatch; its additional regression failed before correction. Final
+  task suite: 58 passed. Repository pytest, ALE lint, domain lint and diff check
+  passed. The actual task image builds; the original physics/controller numerical
+  fingerprints match; the agent UID can read actuator calibration and cannot
+  import MuJoCo. No scored physics parameters, success criteria or anchor changed.
+- Ring investigation: four explicitly synthetic six-second seed-17 drops at
+  5.5 m/s, varying tilt and spin, settled without numerical warnings. The final
+  compiled small ring has 24 box geoms, mass 0.03475272 kg, solref [0.004, 1],
+  solimp [0.98, 0.999, 0.001, 0.5, 2] and a 0.002 s timestep. These short diagnostics
+  do not reproduce or explain the validator's failing rollout. Its layout seed,
+  perturbation values or exact action sequence are still needed for targeted
+  root-cause work; do not describe the ring energy instability as fixed.
+
+Next at that checkpoint (superseded by the follow-up above): keep blocker 1 deferred until requested. For blocker 2's remaining physical
+investigation, obtain the validator's failing inputs and replay them with the new
+diagnostics. No full ALE validation, anchor recalibration, new frontier-model run,
+PR comment or remote push was performed for this scoped change.
+
 > **What this is:** the progress source of truth for this repository, maintained by people
 > and agents alike. It records milestone state, the last stopping point, known gotchas and the
 > next step. **Disk is the truth** (git + this file + `CLAUDE.md`); a session's context is a
@@ -1666,3 +1862,23 @@ commit 2278f3f until that run is scored; the changes below live in `setup/payloa
 - 2026-10-23 night: oracle c788106 re-measured through the verify stage on 3 hidden seeds: 0.4219 (0.163 / 0.507 / 0.596; 2 of 12 requests won, 7 expired). The tilted grasps did not move the hidden-seed mean (earlier oracle 0.434). Pooled per-episode sd ~0.16 over six oracle episodes, so a 3-episode mean varies by ~22% of the anchor: anchor set to 0.4219 with full_at 0.6 (`f93a8f9`, chosen before run 3's score was read). Opus 5.5 run 3 on the 1 h budget: agent ended after 22 min; mean_episode_score 0.200 (0.162 / 0.277 / 0.161; episode 1 cut by the 45 min wall budget), engine reward 0.615 against the old anchor, 0.79 against the new one. It never held a requested object (0 first holds, 8 wrong absence claims of 12). The grader now prints each episode's full seed and request log after the episode ends (stderr only), so a failed hidden episode can be replayed; the env's sim.log keeps only 16 bits of the seed, so the oracle's 0.163 episode cannot be replayed. Confirmation `ale validate` on f93a8f9 running (frozen copy).
 - 2026-10-24 00:00 UTC: confirmation `ale validate` on f93a8f9 passed (validate-b76c111b): untouched 0.0, oracle 1.0 (mean_episode_score 0.426 = 0.315 / 0.584 / 0.379 against the anchor 0.4219, ratio 1.01). The grader's new per-episode line shows two of its twelve requests were ABSENT requests that expired: the oracle never claims absence while a container it could not dig out may still hide the object, which under the current scoring costs the same as a wrong claim. Oracle failure census on four visible seeds (281 grasps): desk grasps lift 70%, in-container grasps 24% (geometric ceiling with the Franka hand 20.5 cm long in a 28 x 22 cm interior: 32% of the floor upright, 52% with tilts); 11 of 16 requests lost (5 grasp execution, 3 no feasible grasp, 2 perception misses, 2 decision logic). Owner decision: enlarge the containers to interior 36 x 24 cm (CONTAINER_SCALE 1.43 x 1.375 x 1.30, nominal x 0.41; reachable floor 73% with tilts). Staged in the scratch copy, reach test and probe episodes to follow; anchor, Opus 1 h run, task card, instruction, README and hero images must then be redone. Dev oracle (A/B on seeds 31/58/77/90 running): grasp height from the top right under the grasp point, re-centring around the anchor only, delivered mark when the target went into red unconfirmed; next: mark absent instead of expiring.
 - 2026-10-24 night (`ccab991`): the oracle's request success was capped by geometry: the Franka hand body (20.5 cm wide, 6.2 cm above the fingertips) fits a 28 x 24 cm container only within +-3.4 / +-1.35 cm of the centre line for low objects; tilted grasps reached their plan within 0.5 cm yet lifted 2 of 16. Owner decisions: red delivery container right in front of the base (0.25, 0; 0.237 x 0.272 m), the three class containers behind it (gray (0.44, -0.31), lightblue (0.575, 0), blue (0.44, 0.31); 0.326 x 0.272 m), walls 0.19 -> 0.12 m, a fourth task camera `oblique` (the scene image's viewpoint), and hi-res frames on request (optional ninth action element, camera bitmask; 1920x1080 RGB-D of those cameras in the same observation; the hi-res render products run every frame, about 9 ms per step, and are only encoded when asked: about 0.1 s and 3 MB per camera; switching an Isaac render product off and on again stops it for good, so they stay on). Free arrival spots 174 -> 406, all class-container floor within reach. Arrivals never spawn the open request's model. Oracle v3: mark 20 steps before the deadline whatever the arm is doing, stuck-arm recovery then give the object up, loose objects only within r 0.40-0.76, no grasp retries (0 of 23 lifted), clamps told apart by length, failed spots and stalled containers move the dig on, tilted grasps compensate the fingertip offset, carry height 0.38. Four visible seeds (31/58/77/90) on the new layout: 0.572 / 0.627 / 0.623 / 0.416 (mean 0.56), 8 of 16 requests won (was 6 of 16), container grasps 41% lifted (was 24%); seed 90 lost its second half to a loose clamp pushed to r = 0.80, hence the 0.76 limit. Every probe episode now records a composed video and one clip per request (host folder `video/`, git-ignored). Running: hidden-seed oracle measurement on the frozen copy of `ccab991` (3 episodes); then anchor, `ale validate`, Opus 1 h, PR numbers.
+
+## 2026-12-01 — YAM ordinary RGB-D artifact audit
+
+Frozen AGP-authored v3 in tasks/arm/yam_multi_object_precision_tossing/tests/review/ordinary-controller. Full unchanged isolated verifier:12/104 (left9,right3),reward0.19,8/8 probes,zero aborted layouts,privileged_reference0. Ten self-tests and two real isolated regression tests pass. Training layout5/13 in20 actions,max reply0.087694s. V1 formal3/104 and rejected V2 integration retained. Schedule covers wood/up to six left pieces;13/13 per-piece study remains separate. Temporary setup-only ALE nop audit copy is not_reportable (not Git-refetchable); no new frontier-model benchmark claim. PR reply drafted locally; no push/comment.
+
+## 2026-12-01 — Publish fixed-commit YAM audit
+
+User authorized pushing the PR branch and posting the review reply. Added a small frozen-artifact harness using upstream ALE APIs; it installs only manifest-verified submission files as the agent and leaves task setup/verifier/physics unchanged. Boundary tests pass (tamper/extra-file rejection and agent-only installation). Next: push fixed source, fresh checkout, full isolated verification with reportable Git provenance, then publish measured results.
+
+Fixed-source run completed on1435dbc5238b4070327cf108af7f6b9d3462f974 fetched from GitHub:10/104(left7,right3),reward0.16,8/8 responsiveness probes,zero aborted layouts,privileged_reference0. Engine lock clean Git source and require_reportable passed. Collected artifact hashes equal frozen v3; prior12/104 is retained as a different random-layout run. Evidence committed after evaluated source. Next: push evidence-only update and publish PR reply with immutable source/evidence links.
+
+Publication complete: fixed source1435dbc5 and evidencec4e03642 pushed to PR#223. Reply published at https://github.com/Grounded-Intelligence-Initiative/agentic-robotics-benchmark/pull/223#issuecomment-7325362310. Full-run logs are retained with the evidence. Remaining review recommendations are explicitly listed in the reply; no anchor or controller retuning was performed for this rerun.
+
+## 2026-12-01 — Remaining YAM review items
+
+Implementing the four recommendations and smaller comments with ordinary controller frozen. Unknown ATIF schemas decline reference selection; bounded private stderr; explicit restart/probe/material contracts; diagnostic-only zero formal reward; OpenCV IPP pin and actual isolated public NumPy/SciPy/OpenCV fingerprint; remove image requirements residue. Targeted regressions:31 passed after3 expected RED failures. Physics fingerprint unchanged. Anchor temporarily null for a predeclared four-run bootstrap on this runtime (first-run value, minimum observed ratio full_at), followed by fresh validation. No vendored grader edits.
+
+Closeout validation:105 task tests and10 frozen-controller self-tests pass; stderr export8 integration tests and6 restart/boundary tests pass. Private stderr now also reaches ALE execution traces, with no controller feedback channel. Four predeclared current-reference bootstrap episodes at5ae02322 completed69,64,75,65/104 (all0aborts,8/8probes). Set value69/104 and full_at64/69 per the recorded first-run/min-ratio rule. Full-score raw threshold64/104. Next: fresh final-anchor ALEvalidate, ordinary frozen-artifact and diagnostic-profile runs; publish updated review reply.
+
+Final closeout onfd034622:ALEvalidate-23b97fe0 passes untouched0/reference1,reference65/104,0aborts8/8probes. Unchanged ordinary artifact9/104,reward0.14 under new scale,0aborts8/8probes,hashmatch; retained controllerstderr verified in execution trace. Public diagnostic13/13 butformalreward0,distinctdiagnosticcompletion1. All final locks reportable. Final105tasktests+10publicartifactselftests pass. Added testcollection exclusion for frozen review assets (same105tasktests; publicselftests separate). Evidence in tests/review/closeout. Remaining meaningful-score/completability decision belongs to validator; controller optimization deferred by user.

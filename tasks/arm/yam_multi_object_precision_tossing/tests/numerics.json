@@ -1,0 +1,16 @@
+{
+  "physics": "e86c64747cfea325a9ed6630caa0722439f3a64c2b1de83f72df409ad30584bb",
+  "controller": {
+    "numpy": "7043d13d15c39a34ef17b5e8ad1ff7af8605e64359dcea44ebda3b532d5e7b8e",
+    "opencv": "80bfe1185250e851392ca0cdc7af93e68cd58c53055f4c9991adeee3102d81d4",
+    "pins": {
+      "NPY_DISABLE_CPU_FEATURES": "X86_V4 AVX512_ICL AVX512_SPR",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_CORETYPE": "Haswell",
+      "OPENBLAS_L2_SIZE": "256",
+      "OPENBLAS_NUM_THREADS": "1",
+      "OPENCV_IPP": "avx2"
+    },
+    "scipy": "6622f70d75a52e8fa5c3efb2929a7fd97ed6c3ee44a64f90f34e2fab914a6923"
+  }
+}

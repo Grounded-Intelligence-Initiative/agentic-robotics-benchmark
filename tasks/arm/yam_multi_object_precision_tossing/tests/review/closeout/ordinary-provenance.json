@@ -1,0 +1,141 @@
+{
+  "task": {
+    "name": "grounded-intelligence-initiative/yam_multi_object_precision_tossing",
+    "spec_hash": "sha256:17e94836408b57793935ce0f9d8973f1659992923b6964aa10ade4ad22a974fe",
+    "content_digest": "sha256:a32fb83a11f7977598f517e90969cc0b3244190c5d18b5d0d3aaa9f8a1cc437f",
+    "source": {
+      "kind": "git",
+      "repo": "https://github.com/Grounded-Intelligence-Initiative/agentic-robotics-benchmark.git",
+      "commit": "fd03462255b3612292184dac4d5c4c165bd32908",
+      "path": "tasks/arm/yam_multi_object_precision_tossing",
+      "dirty": false
+    },
+    "non_verifier_digest": "sha256:91fd3c95376b7c7b99bd49ea8a8a9b96de344b4d7e90a7f8a1cda1c1c16dadce",
+    "variables": [
+      {
+        "table": "verifier",
+        "name": "YAM_EVALUATION_PROFILE",
+        "source": "env_file"
+      }
+    ]
+  },
+  "image": {
+    "declaration": {
+      "kind": "container",
+      "ref": null,
+      "base_ref": null,
+      "user": "user",
+      "build_timeout_sec": 3600.0
+    },
+    "source": "local",
+    "input_identity": "sha256:eda3eb9fddb26c556437fddd3c59b603c1d9d564c1de8ca8e84981e9ef188b69",
+    "image_source_identity": "sha256:1bca00c3eefe514ab2975c12386dde72be1f4b973ecc711bf57bc50d73386bfd",
+    "prepared_identity": "sha256:74dd472d1a1ed5e8ed4f19af1cc98ce4802c76ae4e716e6ae511635be01a45c8",
+    "runtime_ref": "sha256:74dd472d1a1ed5e8ed4f19af1cc98ce4802c76ae4e716e6ae511635be01a45c8",
+    "oci_identity": null,
+    "base_materials": [
+      "77280f2f771df71f90786c314fe1bbc1e023feac652969bbf139c280babf2eb7",
+      "f891988f27075f9b19b10c1630956513554f3b5de290ae99ee4a69db59262c63",
+      "pkg:docker/ghcr.io/agentslastexam/container-ubuntu22-base@0.1.1?platform=linux%2Famd64",
+      "pkg:docker/ghcr.io/astral-sh/uv@0.11?platform=linux%2Famd64"
+    ],
+    "resolved_reference": null,
+    "materializer_identity": null,
+    "builder_identity": null,
+    "provider": "docker",
+    "observed_identity": "sha256:74dd472d1a1ed5e8ed4f19af1cc98ce4802c76ae4e716e6ae511635be01a45c8",
+    "observed_ref": "sha256:74dd472d1a1ed5e8ed4f19af1cc98ce4802c76ae4e716e6ae511635be01a45c8"
+  },
+  "framework": {
+    "version": "0.1.1",
+    "commit": "bfb75050aca2c54b45c5ab23bae6028a834a468a",
+    "schema_version": 2
+  },
+  "resources": {
+    "requested": {
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": null,
+      "gpus": 0,
+      "gpu_types": [],
+      "sudo": false
+    },
+    "effective": {
+      "cpus": 2,
+      "memory_mb": 4096,
+      "storage_mb": null,
+      "gpu": null,
+      "sudo": false,
+      "network_mode": "block",
+      "provider": "docker",
+      "desktop_resolution": {
+        "width": 1024,
+        "height": 768
+      }
+    }
+  },
+  "timeouts": {
+    "agent": null,
+    "verify": null
+  },
+  "verification": {
+    "mode": "separate",
+    "image": {
+      "declaration": {
+        "kind": "container",
+        "ref": null,
+        "base_ref": null,
+        "user": "user",
+        "build_timeout_sec": 3600.0
+      },
+      "source": "local",
+      "input_identity": "sha256:eda3eb9fddb26c556437fddd3c59b603c1d9d564c1de8ca8e84981e9ef188b69",
+      "image_source_identity": "sha256:1bca00c3eefe514ab2975c12386dde72be1f4b973ecc711bf57bc50d73386bfd",
+      "prepared_identity": "sha256:74dd472d1a1ed5e8ed4f19af1cc98ce4802c76ae4e716e6ae511635be01a45c8",
+      "runtime_ref": "sha256:74dd472d1a1ed5e8ed4f19af1cc98ce4802c76ae4e716e6ae511635be01a45c8",
+      "oci_identity": null,
+      "base_materials": [
+        "77280f2f771df71f90786c314fe1bbc1e023feac652969bbf139c280babf2eb7",
+        "f891988f27075f9b19b10c1630956513554f3b5de290ae99ee4a69db59262c63",
+        "pkg:docker/ghcr.io/agentslastexam/container-ubuntu22-base@0.1.1?platform=linux%2Famd64",
+        "pkg:docker/ghcr.io/astral-sh/uv@0.11?platform=linux%2Famd64"
+      ],
+      "resolved_reference": null,
+      "materializer_identity": null,
+      "builder_identity": null,
+      "provider": "docker",
+      "observed_identity": "sha256:74dd472d1a1ed5e8ed4f19af1cc98ce4802c76ae4e716e6ae511635be01a45c8",
+      "observed_ref": "sha256:74dd472d1a1ed5e8ed4f19af1cc98ce4802c76ae4e716e6ae511635be01a45c8"
+    },
+    "resources": {
+      "requested": {
+        "cpus": 2,
+        "memory_mb": 4096,
+        "storage_mb": null,
+        "gpus": 0,
+        "gpu_types": [],
+        "sudo": false
+      },
+      "effective": {
+        "cpus": 2,
+        "memory_mb": 4096,
+        "storage_mb": null,
+        "gpu": null,
+        "sudo": false,
+        "network_mode": "open",
+        "provider": "docker",
+        "desktop_resolution": {
+          "width": 1024,
+          "height": 768
+        }
+      }
+    }
+  },
+  "agent": {
+    "harness": "yam-frozen-rgbd-artifact",
+    "family": "autonomous",
+    "version": "1",
+    "integrity": "sha256:5f18a0af0079f238135836ec4279f67e5b6fc0215bb9cbedc6032dbb334a4e68",
+    "model": "none"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "yam-actuators-v1",
+  "joint_order": ["joint1", "joint2", "joint3", "joint4", "joint5", "joint6"],
+  "control_timestep_s": 0.002,
+  "joints": {
+    "target_interpolation": "piecewise_linear",
+    "reference_rate_limit_rad_s": [3.5, 4.2, 5.5, 6.0, 4.0, 4.0],
+    "kp_nm_rad": [100, 150, 130, 58, 40, 35],
+    "kd_nm_s_rad": [7, 10, 8, 3, 2, 2],
+    "bias_force_compensation": "gravity_coriolis_centrifugal",
+    "torque_limit_nm": [18, 24, 19, 8, 5, 5],
+    "damping_nm_s_rad": [0.15, 0.15, 0.15, 0.15, 0.15, 0.15],
+    "armature_kg_m2": [0.018, 0.018, 0.018, 0.018, 0.018, 0.018]
+  },
+  "gripper": {
+    "target_interpolation": "zero_order_hold",
+    "driven_joint": "joint7",
+    "coupled_joints": ["joint7", "joint8"],
+    "coupling": "joint7 = joint8 through a joint equality constraint",
+    "half_gap_range_m": [0, 0.04695],
+    "kp_n_m": 1800,
+    "kv_n_s_m": 20,
+    "force_limit_n": 18,
+    "damping_n_s_m": [2, 2],
+    "armature_kg": [0.004, 0.004]
+  }
+}

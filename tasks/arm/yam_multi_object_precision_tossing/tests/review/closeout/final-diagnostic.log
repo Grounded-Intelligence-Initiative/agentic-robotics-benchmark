@@ -1,0 +1,5 @@
+auth  harness=oracle provider=none requested=auto effective=api-key source=default model=claude-sonnet-5 profile=none
+completed  grounded-intelligence-initiative.yam_multi_object_precision_tossing-92fd5040  (35.0s)
+  rewards: {'reward': 0.0}
+  run dir: /home/realhand01/ALE-Robotics-Contribution/yam-controller/runs/yam-diagnostic-closeout-fd034622/grounded-intelligence-initiative.yam_multi_object_precision_tossing-92fd5040
+run yam-diagnostic-closeout-fd034622: 1/1 completed
