@@ -1,0 +1,27 @@
+{
+ "fingerprint": "7f1238d6bfc664fef0ffa695e8261f89404653833e02cdb5e24afcef30fc8728",
+ "math": {
+  "big": "c7969dbab7b56aa3",
+  "exp_float32": "a9c05a8b21704f53",
+  "exp_float64": "51085b941091f89f",
+  "lin_2500": "f0599e435a2bf9d1",
+  "lin_3": "1295885f1f5c8263",
+  "lin_40": "8513f86ea722a54c",
+  "lin_781": "bbce30b234c1bc11",
+  "red_float32_4096": "946977baada0efbb",
+  "red_float32_64": "b6d0f640f586affa",
+  "red_float32_7": "318364f236fe00ae",
+  "red_float32_781": "1aa66a382398cbc1",
+  "red_float64_4096": "b92ae8fff9311459",
+  "red_float64_64": "a696c857bb599e2d",
+  "red_float64_7": "5b4a26e9e5c0b1a1",
+  "red_float64_781": "a6536c6e944afd32",
+  "scipy": "5f19cd0d79c0d941",
+  "trig_float32": "e0b44c03f3acd14a",
+  "trig_float64": "fa0456f886dc5f31"
+ },
+ "seed": 20261201,
+ "simulation": "6813bb8cb902f9abff42da7dea3ffa8c83c205c23c8f13e0388c43ccedc6508b",
+ "steps": 300,
+ "what": "fingerprint: sha256 of `simulation` (the sha256 of qpos, qvel, the wrench and the pictures after each of the script's control steps) and of `math` (hashes of NumPy and SciPy results from a Python started as a controller is): tests/numerics_check.py"
+}

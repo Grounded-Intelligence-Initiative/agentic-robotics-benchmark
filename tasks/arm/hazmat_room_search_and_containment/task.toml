@@ -1,0 +1,43 @@
+schema_version = "1.4+ale.1"
+
+# The agent leaves its controller (run.sh and what it needs) here.
+artifacts = ["/home/user/submission"]
+
+[task]
+name = "grounded-intelligence-initiative/hazmat_room_search_and_containment"
+
+[metadata]
+platform = "arm"
+
+# A MuJoCo model of a mobile manipulator in a furnished laboratory: about 1350 control steps per
+# second on one core of a Ryzen 9 9950X3D (physics, spill bookkeeping and observation), and about
+# 95 ms for each picture of the cart's camera (ray-cast in Python), measured by the validator.
+[environment]
+cpus = 2
+memory_mb = 4096
+
+[agent]
+timeout_sec = 10800
+network_mode = "no-network"
+
+# Separate verification: a fresh verifier sandbox with only /home/user/submission restored.
+# 24 episodes of at most 75000 control steps each (1500 s at 50 Hz). The controller's own time
+# (READY, every reply, and a fixed 0.1 s for every picture) is charged to a budget of 10800 s
+# (tests/grader_config.json); the simulation and the drawing are not. The worst a submission can
+# make the stage take, term by term, at the validator's measured costs on two logical CPUs of a
+# Ryzen 9 9950X3D: its own time, at most 10800 s plus one 5 s deadline and three restarts' READY
+# (60 s); the pictures the budget lets it buy, at most 108000 at 94.7 ms, 10230 s; every step of
+# 24 full episodes, 1.8 M at 0.74 ms, 1330 s; building 24 labs, the numerics check and the egress
+# self-test, about 200 s. That is about 22700 s; 36000 s leaves room for a host about 2x slower
+# at the grader's own work. Beyond that, tests/verify.py's VerifierDeadline (35100 s,
+# grader_config.json `verifier_deadline_s`) writes the verdict with the episodes not finished
+# counted as not won, so a run always ends with a score. The reference spends 4700 to 5800 s
+# of its budget in 24 episodes, and its verify stage took about 1.5 h in the validator's run.
+[verifier]
+timeout_sec = 36000
+environment_mode = "separate"
+
+[verifier.environment]
+cpus = 2
+memory_mb = 4096
+gpus = 0
