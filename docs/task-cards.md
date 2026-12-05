@@ -46,7 +46,7 @@ stages = ["behavior"]
   scale on a road or a track (autonomous driving, racecars), an AMR, AGV or UGV, a rover. A task
   that uses several kinds of robot is filed under the one its
   scored work is about: a robot's own assembly by an industrial arm under that robot's platform,
-  a mixed fleet under `swarm`, a mobile manipulator whose scored work is manipulation under
+  a mixed fleet under `swarm` ("Multi robot"), a mobile manipulator whose scored work is manipulation under
   `arm`.
 
 ## Before a merge

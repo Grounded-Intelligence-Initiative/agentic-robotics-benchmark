@@ -7,7 +7,10 @@
 > before every hand-off. Where it disagrees with the code or `git log`, the code wins: fix
 > this file.
 >
-> Last updated: 2026-12-03 (§24: `vendor/ale` @ `43abab5`, the Codex CLI harness switches
+> Last updated: 2026-12-05 (the platform `swarm` is labelled "Multi robot" in
+> `tasks/platforms.json`: the field speaks of multi-robot systems far more than of swarms, and
+> the platform holds teams and fleets as well; the key and the task folders under
+> `tasks/swarm/` stay as they are). Before that: 2026-12-03 (§24: `vendor/ale` @ `43abab5`, the Codex CLI harness switches
 > the provider's web search off unless the task's network is open). Before that: 2026-12-03
 > (§23: the graders score as measured: the kit's reward is the
 > task's metric itself, the benchmark's gate accepts a reference solution at its review
