@@ -1,0 +1,18 @@
+{
+  "dt_s": 0.2, "site_axes": ["outward", "starboard", "down"],
+  "body_axes": ["forward", "starboard", "down"],
+  "cage_m": [0, 0, 12], "launch_m": [2, 0, 12], "launch_yaw_rad": 0,
+  "nominal_envelope_m": [1.1, 0.6, 0.45], "dry_mass_kg": 26,
+  "nominal_pair_spacing_m": {"stern_lateral": 0.5, "vertical_longitudinal": 0.8},
+  "command_order": ["port", "stbd", "fore_vertical", "aft_vertical"], "command_limits": [-1, 1],
+  "pipe_radius_m": 0.34, "sonar_shape": [32, 16], "azimuth_start_deg": -62, "azimuth_step_deg": 4,
+  "elevation_deg": [-14,-7,0,7,14,21,28,35,42,49,56,64,72,82,94,108],
+  "sonar_slant_limits_m": [0.08, 14], "usbl_period_ticks": 10,
+  "sonar_mount_limit_deg": {"roll":7,"pitch":4,"yaw":6}, "dvl_beam_tilt_deg": 30,
+  "minimum_clearance_m": 0.50, "structural_clearance_m": 0.30, "inspection_ticks": 15,
+  "inspection_standoff_m": {"crown":[0.75,1.4],"flank":[0.35,1.05],"scour":[0.65,1.2]}, "inspection_half_window_x_m": 1.2,
+  "inspection_offset_m": {"crown":[-0.45,0.45],"port":[-1.10,-0.45],"stbd":[0.45,1.10],"scour":[-0.45,0.45]}, "inspection_speed_mps": 0.35,
+  "inspection_yaw_from_outward_tangent_rad": {"crown":[-0.43,0.43],"port":[-0.32,0.78],"stbd":[-0.78,0.32],"scour":[-0.43,0.43]},
+  "dock_half_width_m": [0.65, 0.14, 0.35], "dock_yaw_rad": 3.141592653589793,
+  "dock_yaw_tolerance_rad": 0.20, "dock_pitch_tolerance_rad": 0.030, "dock_speed_mps": 0.35
+}

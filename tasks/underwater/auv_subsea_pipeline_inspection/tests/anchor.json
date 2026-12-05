@@ -1,0 +1,7 @@
+{
+  "metric": "mission_quality",
+  "direction": "higher",
+  "value": 1.0,
+  "full_at": 1.0,
+  "source": "Reference controller over stdio: 20 docks in 20 deployments, all 89 stations inspected and full coverage. Mean mission quality 1.0; zero thrust 0.0."
+}
