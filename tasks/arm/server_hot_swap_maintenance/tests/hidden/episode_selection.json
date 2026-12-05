@@ -1,0 +1,343 @@
+{
+ "rule": "candidates are taken in index order; a candidate is kept when the reference completed it (credit 1) in its run over the wire; the first N kept form the set. The set therefore holds only work orders the reference completes; it says nothing of the others' difficulty.",
+ "n": 10,
+ "order_salt": "srv-order-51b7",
+ "frozen_sha256": {
+  "srv_sim.py": "32b44a576d320de7c6294d68c59f14309e2e4084133173a27c253abe59b2b38e",
+  "srv_env.py": "01343a915c67eca61036de0926b47237e9d17686529726e7194ffe1a91170765",
+  "episode.py": "439f066e83e956ce815ddee8a80caced2900d0c535f769495e6e29380128d890",
+  "srv_grade.py": "0c250421dc42343cb3ff1234df3b21c147475ceb9f4917a7a4c8692ef6acb967"
+ },
+ "graded_order": [
+  {
+   "unit": "u2",
+   "candidate": 2
+  },
+  {
+   "unit": "u7",
+   "candidate": 9
+  },
+  {
+   "unit": "u4",
+   "candidate": 6
+  },
+  {
+   "unit": "u1",
+   "candidate": 1
+  },
+  {
+   "unit": "u8",
+   "candidate": 10
+  },
+  {
+   "unit": "u9",
+   "candidate": 11
+  },
+  {
+   "unit": "u3",
+   "candidate": 5
+  },
+  {
+   "unit": "u0",
+   "candidate": 0
+  },
+  {
+   "unit": "u5",
+   "candidate": 7
+  },
+  {
+   "unit": "u6",
+   "candidate": 8
+  }
+ ],
+ "candidates": [
+  {
+   "index": 0,
+   "credit": 1.0,
+   "steps": 2131,
+   "end": "done",
+   "incident": null,
+   "failed_slots": [
+    9
+   ],
+   "failed_fan": 2,
+   "kept": true
+  },
+  {
+   "index": 1,
+   "credit": 1.0,
+   "steps": 3025,
+   "end": "done",
+   "incident": null,
+   "failed_slots": [
+    10
+   ],
+   "failed_fan": 3,
+   "kept": true
+  },
+  {
+   "index": 2,
+   "credit": 1.0,
+   "steps": 2691,
+   "end": "done",
+   "incident": null,
+   "failed_slots": [
+    2
+   ],
+   "failed_fan": 2,
+   "kept": true
+  },
+  {
+   "index": 3,
+   "credit": 0.0,
+   "steps": 6000,
+   "end": "time",
+   "incident": null,
+   "failed_slots": [
+    3
+   ],
+   "failed_fan": 3,
+   "kept": false
+  },
+  {
+   "index": 4,
+   "credit": 0.0,
+   "steps": 6000,
+   "end": "time",
+   "incident": null,
+   "failed_slots": [
+    10
+   ],
+   "failed_fan": 2,
+   "kept": false
+  },
+  {
+   "index": 5,
+   "credit": 1.0,
+   "steps": 2032,
+   "end": "done",
+   "incident": null,
+   "failed_slots": [
+    0
+   ],
+   "failed_fan": 1,
+   "kept": true
+  },
+  {
+   "index": 6,
+   "credit": 1.0,
+   "steps": 2454,
+   "end": "done",
+   "incident": null,
+   "failed_slots": [
+    9
+   ],
+   "failed_fan": 2,
+   "kept": true
+  },
+  {
+   "index": 7,
+   "credit": 1.0,
+   "steps": 2433,
+   "end": "done",
+   "incident": null,
+   "failed_slots": [
+    1
+   ],
+   "failed_fan": 3,
+   "kept": true
+  },
+  {
+   "index": 8,
+   "credit": 1.0,
+   "steps": 2787,
+   "end": "done",
+   "incident": null,
+   "failed_slots": [
+    6
+   ],
+   "failed_fan": 0,
+   "kept": true
+  },
+  {
+   "index": 9,
+   "credit": 1.0,
+   "steps": 2282,
+   "end": "done",
+   "incident": null,
+   "failed_slots": [
+    6
+   ],
+   "failed_fan": 0,
+   "kept": true
+  },
+  {
+   "index": 10,
+   "credit": 1.0,
+   "steps": 2084,
+   "end": "done",
+   "incident": null,
+   "failed_slots": [
+    0
+   ],
+   "failed_fan": 1,
+   "kept": true
+  },
+  {
+   "index": 11,
+   "credit": 1.0,
+   "steps": 2059,
+   "end": "done",
+   "incident": null,
+   "failed_slots": [
+    0
+   ],
+   "failed_fan": 0,
+   "kept": true
+  },
+  {
+   "index": 12,
+   "credit": 1.0,
+   "steps": 2056,
+   "end": "done",
+   "incident": null,
+   "failed_slots": [
+    8
+   ],
+   "failed_fan": 0,
+   "kept": false
+  },
+  {
+   "index": 13,
+   "credit": 1.0,
+   "steps": 2022,
+   "end": "done",
+   "incident": null,
+   "failed_slots": [
+    0
+   ],
+   "failed_fan": 2,
+   "kept": false
+  },
+  {
+   "index": 14,
+   "credit": 1.0,
+   "steps": 1988,
+   "end": "done",
+   "incident": null,
+   "failed_slots": [
+    1
+   ],
+   "failed_fan": 1,
+   "kept": false
+  },
+  {
+   "index": 15,
+   "credit": 1.0,
+   "steps": 1970,
+   "end": "done",
+   "incident": null,
+   "failed_slots": [
+    0
+   ],
+   "failed_fan": 3,
+   "kept": false
+  },
+  {
+   "index": 16,
+   "credit": 1.0,
+   "steps": 2187,
+   "end": "done",
+   "incident": null,
+   "failed_slots": [
+    5
+   ],
+   "failed_fan": 2,
+   "kept": false
+  },
+  {
+   "index": 17,
+   "credit": 1.0,
+   "steps": 2509,
+   "end": "done",
+   "incident": null,
+   "failed_slots": [
+    2
+   ],
+   "failed_fan": 2,
+   "kept": false
+  },
+  {
+   "index": 18,
+   "credit": 0.0,
+   "steps": 6000,
+   "end": "time",
+   "incident": null,
+   "failed_slots": [
+    3
+   ],
+   "failed_fan": 3,
+   "kept": false
+  },
+  {
+   "index": 19,
+   "credit": 1.0,
+   "steps": 2211,
+   "end": "done",
+   "incident": null,
+   "failed_slots": [
+    0
+   ],
+   "failed_fan": 1,
+   "kept": false
+  },
+  {
+   "index": 20,
+   "credit": 1.0,
+   "steps": 2462,
+   "end": "done",
+   "incident": null,
+   "failed_slots": [
+    10
+   ],
+   "failed_fan": 2,
+   "kept": false
+  },
+  {
+   "index": 21,
+   "credit": 1.0,
+   "steps": 2443,
+   "end": "done",
+   "incident": null,
+   "failed_slots": [
+    9
+   ],
+   "failed_fan": 2,
+   "kept": false
+  },
+  {
+   "index": 22,
+   "credit": 0.0,
+   "steps": 6000,
+   "end": "time",
+   "incident": null,
+   "failed_slots": [
+    11
+   ],
+   "failed_fan": 0,
+   "kept": false
+  },
+  {
+   "index": 23,
+   "credit": 1.0,
+   "steps": 2026,
+   "end": "done",
+   "incident": null,
+   "failed_slots": [
+    4
+   ],
+   "failed_fan": 0,
+   "kept": false
+  }
+ ]
+}

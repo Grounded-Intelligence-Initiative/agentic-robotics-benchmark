@@ -1,0 +1,45 @@
+# server_hot_swap_maintenance: two fixed Franka Pandas (MuJoCo Menagerie, parallel grippers, wrist force/torque sensors,
+# operational-space control at 10 Hz) replace a top-loading storage server's failed hot-swap drive caddy (or two) and
+# its failed fan module. The failed parts show only by small amber status LEDs under visors (seen from in front, not
+# from the overhead camera); the server's pose and every camera's mount are hidden per unit and must be identified
+# from calibration plates and the arms' kinematics; RGB-D with an active-stereo depth model. Caddies and fans are free
+# bodies on contact rails; release buttons, sprung levers with detents and latches, connectors with insertion and
+# retention forces. Irreversible failures end an episode at 0: a healthy drive unseated, a part dropped, a lever made
+# to carry its caddy alone (it breaks), a fan bay empty past the hidden overheat window, a robot pressing on the
+# server. The agent leaves a closed_loop controller (run.sh) that the grader drives over the kit's stdio wire, with
+# probe pairs, on a fixed hidden set of 10 episodes (10 hidden units); credit all or nothing per episode. A
+# commissioning service gives 5 sessions on 4 development units (no credit, no ground truth). tests/README.md.
+
+schema_version = "1.4+ale.1"
+artifacts = ["/home/user/submission"]
+
+[task]
+name = "grounded-intelligence-initiative/server_hot_swap_maintenance"
+
+[metadata]
+platform = "arm"
+tags = ["bimanual", "hot-swap", "datacenter", "closed-loop", "camera-calibration", "rgbd", "contact-mechanics",
+        "irreversible-failure", "panda", "mujoco", "commissioning", "oracle-token"]
+
+[environment]
+cpus = 8
+memory_mb = 16384
+
+# 3 h; five commissioning sessions on development units (a session runs at simulation speed, a few minutes).
+[agent]
+timeout_sec = 10800
+network_mode = "no-network"
+
+# 10 episodes, at most 6000 control steps each. The original controller budget remains 9000 s,
+# including a 0.05 s charge per requested image. CPU Filament RGB + OSMesa depth measured
+# about 0.03-0.11 s per warm frame. With a 0.12 s allowance, C + 0.05*N <= 9000 implies
+# C + 0.12*N <= 21600 s. Allow 5400 s for physics, 120 s self-tests and 360 s overhead;
+# (21600 + 5400 + 120 + 360) * 1.35 = 37098 s, inside the unchanged timeout below.
+[verifier]
+timeout_sec = 39700
+environment_mode = "separate"
+
+[verifier.environment]
+cpus = 8
+memory_mb = 16384
+gpus = 0

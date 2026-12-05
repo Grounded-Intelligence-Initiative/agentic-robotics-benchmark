@@ -1,0 +1,11 @@
+{
+  "format": "srv-look/1",
+  "description": "PBR look for unchanged server cell geometry; HDR IBL from OVRTX static floor and lights, no moving parts or LEDs. Original unit light factor retained. Original cameras, clip planes and depth sensor retained.",
+  "ibl_intensity": 40000.0,
+  "direct_light_scale": 240000.0,
+  "light_bulb_radius": 0.08,
+  "minimum_roughness": 0.45,
+  "lavapipe_threads": 4,
+  "robot_material": "Painted dielectric shells; explicit metallic=0 replaces legacy MuJoCo -1 sentinel.",
+  "led_material": "Self-lit status display (decor=True); exact live geom RGB, unchanged size/occlusion/flicker/gain. Not a scene light."
+}

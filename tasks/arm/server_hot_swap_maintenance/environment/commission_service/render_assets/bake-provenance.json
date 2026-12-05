@@ -1,0 +1,108 @@
+{
+  "renderer": "OVRTX 0.7.0.1794596436",
+  "scene": "rtx-scene-reset/frames/probe.usda",
+  "scope": "floor-only static environment HDR light probe; robot/tool excluded",
+  "position": [
+    0.4,
+    0,
+    0.6
+  ],
+  "face_order": [
+    "px",
+    "nx",
+    "py",
+    "ny",
+    "pz",
+    "nz"
+  ],
+  "face_forward_up": [
+    [
+      "px",
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0
+      ]
+    ],
+    [
+      "nx",
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0
+      ]
+    ],
+    [
+      "py",
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    [
+      "ny",
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ]
+    ],
+    [
+      "pz",
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0
+      ]
+    ],
+    [
+      "nz",
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ]
+    ]
+  ],
+  "size": 256,
+  "warmup_steps": 48,
+  "linear_rgb_range": [
+    0.22021484375,
+    0.88232421875
+  ],
+  "sha256": "aa32d14b66b54b5ff507c60cfa397dc98574dcca0f8146b7263e36dc08a8758a",
+  "ibl_sha256": "edca910afdd5784d190d7e8eeb14dd54459d75ed62976528be58c757d1517299",
+  "cmgen": "1.81.0, format=ktx, size=64",
+  "ibl_bytes": 129428
+}
